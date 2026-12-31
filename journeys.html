@@ -1,0 +1,1653 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fff">
+<title>TicketXpress — Train journeys, made simple</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+:root{--ink:#20202b;--muted:#858593;--line:#ececf1;--red:#e53d50;--yellow:#ffc84c;--violet:#7447e8;--green:#168a63;--paper:#fff;--wash:#f8f8fb;--shadow:0 12px 34px #26243a0d}*{box-sizing:border-box}body{margin:0;background:var(--wash);color:var(--ink);font:14px 'DM Sans',sans-serif}button,input,select{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.shell{max-width:1440px;margin:auto;min-height:100vh;background:#fff;display:grid;grid-template-columns:246px 1fr}.side{position:sticky;top:0;height:100vh;border-right:1px solid var(--line);padding:26px 18px;display:flex;flex-direction:column;background:white}.brand{display:flex;gap:11px;align-items:center;padding:2px 12px 33px;font:800 21px 'Plus Jakarta Sans';letter-spacing:-.8px}.brand-mark{width:37px;height:37px;border-radius:13px;background:linear-gradient(135deg,var(--red),#ff934e 48%,var(--yellow));display:grid;place-items:center;color:#fff;box-shadow:0 7px 16px #e53d5030}.brand-mark svg{width:21px}.brand em{font-style:normal;color:var(--red)}.nav-title{font-size:10px;font-weight:800;letter-spacing:1.3px;color:#a0a0ad;padding:10px 12px}.nav{display:grid;gap:5px}.nav button{border:0;background:none;border-radius:10px;height:43px;padding:0 12px;text-align:left;display:flex;align-items:center;gap:12px;color:#747481;font-weight:600;transition:.2s}.nav button:hover{background:#faf8ff;color:var(--violet)}.nav button.active{background:#f2edff;color:#6941d5}.nav svg{width:17px;height:17px}.nav .count{margin-left:auto;background:#fff0e6;color:#dc6d35;padding:3px 7px;border-radius:6px;font-size:10px}.side-bottom{margin-top:auto}.help-card{border:1px solid #eee8ff;background:linear-gradient(135deg,#faf7ff,#fff8f1);padding:14px;border-radius:13px;margin:14px 3px}.help-card b{font-size:12px}.help-card p{font-size:11px;color:var(--muted);line-height:1.5;margin:7px 0 12px}.help-card button{border:0;background:white;color:var(--violet);font-weight:700;border-radius:7px;padding:8px 10px;font-size:11px}.profile{border-top:1px solid var(--line);padding:17px 8px 0;display:flex;align-items:center;gap:10px}.avatar{width:36px;height:36px;border-radius:12px;background:linear-gradient(135deg,#f7cc71,#ef8c6c);display:grid;place-items:center;color:white;font-weight:800}.profile b{font-size:12px;display:block}.profile small{color:var(--muted);font-size:10px}.dots{margin-left:auto;color:#999}.main{min-width:0}.topbar{height:75px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 38px;position:sticky;top:0;background:#ffffffed;backdrop-filter:blur(12px);z-index:3}.crumb{font-size:12px;color:var(--muted)}.crumb strong{color:var(--ink)}.top-actions{display:flex;align-items:center;gap:10px}.iconbtn{border:1px solid var(--line);background:white;width:37px;height:37px;border-radius:11px;color:#666;display:grid;place-items:center;position:relative}.iconbtn svg{width:17px}.dot{position:absolute;width:7px;height:7px;border-radius:50%;background:var(--red);right:8px;top:7px;border:1px solid white}.page{padding:30px 38px 48px;max-width:1300px;margin:auto}.welcome{display:flex;justify-content:space-between;align-items:end;margin-bottom:23px}.eyebrow{color:var(--violet);font-size:11px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}.welcome h1{font:800 27px 'Plus Jakarta Sans';letter-spacing:-1px;margin:5px 0}.welcome p{margin:0;color:var(--muted);font-size:13px}.date-chip{border:1px solid var(--line);border-radius:9px;padding:9px 12px;color:#777;font-size:11px;background:white}.search-card{background:#fff;border:1px solid #eeeef2;border-radius:17px;box-shadow:var(--shadow);padding:19px 21px 17px;margin-bottom:22px}.search-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:17px}.search-head strong{font:700 14px 'Plus Jakarta Sans'}.search-head span{color:var(--muted);font-size:11px}.fields{display:grid;grid-template-columns:1fr 42px 1fr 1.12fr 1fr auto;gap:10px;align-items:end}.field label{display:block;color:#898995;font-size:10px;font-weight:700;letter-spacing:.4px;margin:0 0 7px 2px}.inputwrap{position:relative}.inputwrap svg{position:absolute;width:16px;left:12px;top:13px;color:#a09ba8}.inputwrap input,.inputwrap select{width:100%;height:43px;border:1px solid #e9e8ee;border-radius:9px;background:#fff;padding:0 11px 0 36px;color:#292835;font-weight:600;outline:0}.inputwrap input:focus,.inputwrap select:focus{border-color:#a58aee;box-shadow:0 0 0 3px #7447e818}.inputwrap input::placeholder{color:#b5b4bd;font-weight:500}.swap{width:36px;height:36px;border-radius:10px;border:1px solid #eee7ff;color:var(--violet);background:#faf8ff;align-self:end;margin-bottom:3px;display:grid;place-items:center}.swap svg{width:16px}.search-btn{height:43px;background:linear-gradient(110deg,#e43c51,#f37455);border:0;border-radius:9px;color:white;font-weight:700;padding:0 21px;box-shadow:0 6px 14px #e53d502b;white-space:nowrap}.quickdates{display:flex;gap:7px;align-items:center;margin-top:13px;color:#92919b;font-size:10px}.quickdates button{border:1px solid #eeeef2;background:#fff;border-radius:6px;padding:5px 9px;color:#62616d;font-size:10px}.quickdates button.sel{background:#fff8eb;border-color:#f5d990;color:#9f7512;font-weight:700}.grid-main{display:grid;grid-template-columns:minmax(0,1fr) 292px;gap:19px;align-items:start}.section-row{display:flex;justify-content:space-between;align-items:center;margin:0 1px 12px}.section-row h2{font:700 15px 'Plus Jakarta Sans';margin:0}.section-row p{color:var(--muted);font-size:11px;margin:4px 0 0}.sort{border:1px solid var(--line);background:white;border-radius:7px;padding:7px 9px;color:#686875;font-size:10px}.train{border:1px solid var(--line);border-radius:13px;margin-bottom:11px;padding:15px 16px 12px;background:white;transition:.2s}.train:hover{border-color:#dad1fa;box-shadow:0 8px 22px #31215a0a}.train-top{display:flex;align-items:center;gap:10px}.rail-logo{width:35px;height:35px;border-radius:10px;background:linear-gradient(135deg,#fff0ec,#ffe7d5);color:#dd5848;display:grid;place-items:center}.rail-logo svg{width:20px}.train-name{min-width:0}.train-name b{font-size:12px}.train-name small{display:block;color:var(--muted);font-size:10px;margin-top:3px}.train-num{font-size:10px;color:#999;margin-left:4px}.tag{font-size:9px;font-weight:700;color:#687c20;background:#f5f9e7;border-radius:5px;padding:4px 6px;margin-left:auto}.heart{background:none;border:0;color:#b7b6c0;font-size:18px;padding:3px}.journey{display:grid;grid-template-columns:1fr 1.1fr 1fr;align-items:center;margin:15px 0 12px}.station b{font:700 19px 'Plus Jakarta Sans';letter-spacing:-.5px}.station small{display:block;color:#83828e;font-size:10px;margin-top:3px}.station.right{text-align:right}.duration{text-align:center;color:#888793;font-size:10px}.duration .line{height:1px;background:#e5e3eb;margin:7px 5px;position:relative}.duration .line:after{content:'›';position:absolute;right:-1px;top:-10px;font-size:16px;color:#aaa}.duration b{font-weight:500}.availability{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}.avail{border:1px solid #eeeef2;border-radius:8px;padding:8px 9px;cursor:pointer;transition:.2s}.avail:hover,.avail.chosen{border-color:#aa91ed;background:#fcfaff}.avail b{font-size:10px;display:block}.avail span{font-size:10px;color:var(--green);display:block;margin-top:4px;font-weight:700}.avail span.wait{color:#d48924}.avail span.rac{color:#7850cb}.train-foot{border-top:1px solid #f0eff3;margin-top:11px;padding-top:10px;display:flex;align-items:center;justify-content:space-between}.train-foot small{font-size:10px;color:#858490}.train-foot strong{color:#383642}.book-btn{border:0;border-radius:7px;background:#f3efff;color:#6941d5;font-size:10px;font-weight:700;padding:8px 11px}.book-btn:hover{background:var(--violet);color:#fff}.sidecol{display:grid;gap:13px}.widget{background:#fff;border:1px solid var(--line);border-radius:13px;padding:15px}.widget-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.widget-title b{font:700 12px 'Plus Jakarta Sans'}.widget-title a,.widget-title button{border:0;background:none;color:var(--violet);font-size:10px;font-weight:700;padding:0}.promo{height:123px;border-radius:11px;background:linear-gradient(116deg,#fbecdc,#fdf3e5 52%,#f3ebff);padding:14px;position:relative;overflow:hidden}.promo:after{content:'₹';position:absolute;right:12px;bottom:-20px;font:800 105px 'Plus Jakarta Sans';color:#f1b44735}.promo small{color:#b37e20;font-size:9px;font-weight:800;letter-spacing:1px}.promo h3{font:700 15px 'Plus Jakarta Sans';margin:8px 0 5px;max-width:140px}.promo p{font-size:10px;color:#79747c;margin:0}.promo button{margin-top:10px;border:0;background:#fff;border-radius:5px;padding:6px 9px;color:#ae7817;font-size:9px;font-weight:700}.trip{display:flex;gap:9px;padding:8px 0;border-bottom:1px solid #f1f0f4}.trip:last-child{border:0;padding-bottom:0}.trip-icon{width:28px;height:28px;border-radius:8px;background:#f0ebff;color:var(--violet);display:grid;place-items:center}.trip-icon svg{width:14px}.trip b{font-size:10px;display:block;margin-top:1px}.trip small{font-size:9px;color:var(--muted);display:block;margin-top:3px}.status{margin-left:auto;color:var(--green);font-size:9px;font-weight:700}.live{display:flex;gap:10px;align-items:center}.live-icon{width:37px;height:37px;border-radius:11px;background:#fff0ef;color:var(--red);display:grid;place-items:center}.live-icon svg{width:19px}.live b{font-size:10px}.live small{display:block;color:var(--muted);font-size:9px;margin-top:4px}.live button{margin-left:auto;border:0;background:#fff1ef;color:#d64c4b;padding:7px 9px;border-radius:6px;font-size:9px;font-weight:700}.live-dot{width:6px;height:6px;border-radius:50%;background:#e44848;display:inline-block;margin-right:4px}.trackline{display:flex;justify-content:space-between;margin:14px 3px 0;position:relative}.trackline:before{content:'';height:2px;background:#ebe9ef;position:absolute;top:4px;left:5px;right:5px}.stop{position:relative;text-align:center;color:#9b99a4;font-size:8px}.stop:before{content:'';display:block;width:8px;height:8px;border-radius:50%;background:#dddbe4;margin:0 auto 6px}.stop.passed:before{background:var(--violet);box-shadow:0 0 0 3px #eee9ff}.stop.current{color:var(--violet);font-weight:700}.stop.current:before{background:var(--red);box-shadow:0 0 0 4px #ffebe9}.footer-note{text-align:center;color:#aaa8b2;font-size:9px;padding:22px 0 0}.mobile-menu{display:none}.overlay{position:fixed;inset:0;background:#1f1a2d69;z-index:10;display:none;align-items:center;justify-content:center;padding:18px}.overlay.show{display:flex}.modal{background:#fff;border-radius:16px;width:min(600px,100%);max-height:90vh;overflow:auto;padding:22px;box-shadow:0 20px 70px #1a142b33}.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}.modal-head h2{font:700 18px 'Plus Jakarta Sans';margin:0}.close{border:0;background:#f4f3f6;border-radius:8px;width:32px;height:32px;font-size:19px;color:#666}.modal-train{background:#faf9fc;border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;justify-content:space-between;margin-bottom:17px}.modal-train b{font-size:11px}.modal-train small{display:block;color:var(--muted);font-size:10px;margin-top:4px}.steps{display:flex;justify-content:space-between;margin:6px 0 18px}.step{display:flex;align-items:center;gap:6px;color:#999;font-size:10px}.step i{font-style:normal;width:21px;height:21px;border-radius:50%;background:#f1f0f4;display:grid;place-items:center;font-size:9px}.step.on{color:var(--violet);font-weight:700}.step.on i{background:#eee8ff;color:var(--violet)}.coach-layout{display:grid;grid-template-columns:1fr 1fr;gap:17px}.coach-box{border:1px solid var(--line);border-radius:11px;padding:13px}.coach-box h3{font-size:11px;margin:0 0 10px}.coach-select{width:100%;padding:9px;border:1px solid var(--line);border-radius:7px;background:#fff}.seatmap{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:13px}.seat{height:31px;border:1px solid #dbd9e2;border-radius:6px;background:#fff;color:#5c5a65;font-size:9px}.seat.taken{background:#efedf1;border-color:#efedf1;color:#aaa;cursor:not-allowed}.seat.selected{background:#eee8ff;border-color:#916fe9;color:#6941d5;font-weight:800}.seat.window{border-radius:10px 6px 6px 10px}.legend{display:flex;gap:12px;margin-top:11px;color:#85838f;font-size:9px}.legend i{width:9px;height:9px;display:inline-block;border-radius:3px;background:#fff;border:1px solid #ccc;margin-right:4px}.legend .occupied{background:#efedf1;border-color:#efedf1}.legend .chosen{background:#eee8ff;border-color:#916fe9}.passengers{display:grid;grid-template-columns:1fr 1fr;gap:10px}.passengers input,.passengers select{width:100%;height:39px;border:1px solid var(--line);border-radius:8px;padding:0 10px;margin-top:5px}.passengers label{font-size:10px;color:#73717c;font-weight:700}.pay-options{display:grid;gap:8px}.pay-option{border:1px solid var(--line);border-radius:9px;padding:11px;display:flex;align-items:center;gap:9px;font-size:11px;cursor:pointer}.pay-option:has(input:checked){border-color:#a38aeb;background:#faf8ff}.pay-option input{accent-color:var(--violet)}.modal-actions{display:flex;justify-content:space-between;margin-top:17px}.secondary{border:1px solid var(--line);background:white;border-radius:8px;padding:10px 15px;color:#777;font-weight:700}.primary{border:0;background:linear-gradient(110deg,var(--violet),#9e57df);color:white;border-radius:8px;padding:10px 17px;font-weight:700}.msg{font-size:11px;color:var(--red);margin-top:8px;min-height:14px}.toast{position:fixed;bottom:24px;right:24px;background:#252333;color:white;padding:12px 16px;border-radius:10px;box-shadow:var(--shadow);font-size:12px;z-index:20;opacity:0;transform:translateY(10px);transition:.25s;pointer-events:none}.toast.show{opacity:1;transform:none}.settings-row{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px solid var(--line);font-size:12px}.switch{width:36px;height:20px;border-radius:20px;background:#dad8e0;position:relative;border:0}.switch:after{content:'';position:absolute;left:3px;top:3px;width:14px;height:14px;background:#fff;border-radius:50%;transition:.2s}.switch.on{background:var(--violet)}.switch.on:after{left:19px}
+@media(max-width:1100px){.shell{grid-template-columns:210px 1fr}.page{padding-left:24px;padding-right:24px}.topbar{padding:0 24px}.fields{grid-template-columns:1fr 35px 1fr 1fr 1fr}.search-btn{grid-column:1/-1}.grid-main{grid-template-columns:minmax(0,1fr) 260px}}@media(max-width:850px){.shell{display:block}.side{position:fixed;left:-260px;z-index:8;width:246px;transition:.25s;box-shadow:10px 0 30px #20152a18}.side.open{left:0}.mobile-menu{display:grid}.grid-main{grid-template-columns:1fr}.sidecol{grid-template-columns:repeat(2,1fr)}.topbar{height:64px}.page{padding-top:23px}}@media(max-width:580px){.topbar{padding:0 16px}.page{padding:20px 14px 34px}.welcome h1{font-size:22px}.date-chip{font-size:9px;padding:8px}.search-card{padding:15px}.fields{grid-template-columns:1fr 34px 1fr}.fields .field:nth-of-type(3),.fields .field:nth-of-type(4){grid-column:span 1}.fields .field:nth-of-type(4){grid-column:1/3}.fields .field:nth-of-type(5){grid-column:3}.swap{grid-column:2;grid-row:1}.search-btn{grid-column:1/-1}.availability{grid-template-columns:repeat(2,1fr)}.sidecol{grid-template-columns:1fr}.date-chip{display:none}.train{padding:12px}.journey{grid-template-columns:1fr 1fr 1fr}.station b{font-size:17px}.coach-layout{grid-template-columns:1fr}.top-actions .userlabel{display:none}}
+.shell.sidebar-hidden{grid-template-columns:1fr}.shell.sidebar-hidden .side{display:none}.menu-toggle{display:none}.shell.sidebar-hidden .menu-toggle{display:grid}@media(max-width:850px){.shell.sidebar-hidden{display:block}.side{display:flex!important}.shell.sidebar-hidden .side{left:-260px}.shell.sidebar-hidden .side.open{left:0}}
+@media(max-width:850px){.menu-toggle{display:grid}}
+.section-panel{max-width:1000px}.section-heading{margin:2px 0 22px}.section-heading h1{font:800 26px 'Plus Jakarta Sans';letter-spacing:-.8px;margin:7px 0}.section-heading p{font-size:12px;color:var(--muted);margin:0}.section-card{border:1px solid var(--line);border-radius:13px;background:#fff;padding:17px 18px;margin:0 0 12px;box-shadow:0 5px 18px #26243a06}.section-card h3{font:700 13px 'Plus Jakarta Sans';margin:0}.section-card p{font-size:11px;color:var(--muted);line-height:1.65}.booking-item{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}.section-actions{display:flex;gap:8px;flex-wrap:wrap}.section-btn{border:1px solid #eee8ff;background:#f8f5ff;color:#6941d5;border-radius:7px;padding:8px 11px;font-size:10px;font-weight:700}.section-btn.red{border-color:#f9dddd;background:#fff4f3;color:#d94d53}.section-form{display:flex;gap:9px;max-width:560px}.section-form input{height:42px;min-width:0;flex:1;border:1px solid var(--line);border-radius:8px;padding:0 11px}.setting-card{max-width:650px}.help-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.help-grid .section-card{margin:0}@media(max-width:580px){.section-form{flex-direction:column}.help-grid{grid-template-columns:1fr}.booking-item{grid-template-columns:1fr}}
+.page .grid-main{grid-template-columns:minmax(0,1fr)}
+#pageRoot [hidden]{display:none!important}.passenger-form{max-width:700px}.passenger-form fieldset{border:1px solid var(--line);border-radius:10px;margin:16px 0;padding:14px}.passenger-form legend{font-weight:700}.passenger-form .red{margin-top:12px}@media(max-width:540px){.passenger-form .passengers{grid-template-columns:1fr}}.confirmed-ticket{border-top:4px solid var(--violet)}.ticket-pnr{padding:14px;background:#f6f2ff;border-radius:8px}.ticket-pnr strong{letter-spacing:2px;margin-left:8px}.confirmed-ticket h2{font-size:16px;margin-top:20px}.confirmed-ticket ul{padding:0;list-style:none}.confirmed-ticket li{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:12px 0;overflow-wrap:anywhere}.confirmed-ticket small{display:block;color:#696777;margin-top:4px}:root{--ink:#282039;--line:#e7e1e7;--muted:#746e79;--violet:#5b3689;--red:#bd3650;--yellow:#edc76e;--shadow:0 12px 38px #3524480b}
+body,.shell,.main{background:white}.side{background:#251e33;color:#fff9ee;border:0;overflow-y:auto}.brand{font:600 32px Georgia,serif;letter-spacing:-1.7px;color:#fff8ed}.brand-mark{font:italic 30px Georgia,serif;color:#382539;background:linear-gradient(135deg,#ffebaa,#eab971 65%,#da9187);border-radius:50% 50% 8px 50%;box-shadow:none}.nav-title{color:#c8b6d5}.nav button{color:#e4dce9}.nav button.active,.nav button:hover{color:white;background:#483557}.nav button.active{box-shadow:inset 3px 0 #e6c07d}.profile{width:100%;border:0;border-top:1px solid #675773;background:transparent;color:white;text-align:left;cursor:pointer}.profile small,.dots{color:#dfcee6}.avatar{background:linear-gradient(135deg,#76598c,#b66883)}.profile b{overflow-wrap:anywhere}.userlabel{width:auto;padding:0 10px}.topbar{border-bottom-color:#e8e0d7}.crumb{font-size:13px}.search-card,.section-card,.train,.modal{border-radius:16px;border-color:#e5dfe5;box-shadow:var(--shadow)}.search-card{padding:clamp(16px,3vw,36px);border-top:3px solid #caa15b}.search-head h1,.section-heading h1,.section-card h1,.page> .section-heading h1,.modal-head h2{font:normal clamp(27px,3vw,38px)/1.12 Georgia,serif;letter-spacing:-1px;margin:0 0 12px}.section-card h1{margin-top:8px}.section-heading .eyebrow{color:#795a3c}.primary,.search-btn{background:linear-gradient(115deg,#573580,#933c70 70%,#b84550);box-shadow:0 4px 10px #61355620}.quickdates{flex-wrap:wrap}.field,.inputwrap{min-width:0}.section-card,.train{padding:clamp(16px,2vw,25px)}.section-panel{max-width:none}.passenger-form{margin-inline:auto}.confirmed-ticket{border-top-color:#bd985f}.train .rail-logo{background:linear-gradient(130deg,#fff1c9,#f6d5de);color:#8c405c}
+@media(max-width:1100px){.search-card .fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;position:relative}.fields>.field:nth-of-type(n){grid-column:auto;grid-row:auto}.fields>.swap{position:absolute;top:25px;left:50%;transform:translateX(-50%);width:29px;height:29px;z-index:1;border-radius:50%;background:#fff}.fields>.field:first-child .inputwrap input{padding-right:16px}.fields>.search-btn{grid-column:1/-1}.fields .inputwrap input,.fields .inputwrap select{min-width:0}.page{width:100%}}
+@media(max-width:420px){.search-card .fields{grid-template-columns:minmax(0,1fr)}.fields>.swap{position:static;transform:none;justify-self:end;margin:-8px 0}.quickdates{line-height:1.5}}@media(max-width:1100px){
+.search-card .fields{grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr);grid-template-areas:"origin swap destination" "date date travelclass" "submit submit submit";column-gap:8px}
+.search-card .fields>.field:nth-of-type(1){grid-area:origin}
+.search-card .fields>.field:nth-of-type(2){grid-area:destination}
+.search-card .fields>.field:nth-of-type(3){grid-area:date}
+.search-card .fields>.field:nth-of-type(4){grid-area:travelclass}
+.search-card .fields>.swap{grid-area:swap;position:static;transform:none;justify-self:center;align-self:end;width:36px;height:40px;margin:0 0 1px}
+.search-card .fields>.search-btn{grid-area:submit}
+}
+@media(max-width:400px){.search-card .fields{grid-template-columns:minmax(0,1fr) 40px;grid-template-areas:"origin swap" "destination swap" "date date" "travelclass travelclass" "submit submit"}.search-card .fields>.swap{align-self:center}}
+.official-link{display:inline-block;margin:12px 0;color:#573580;text-decoration:underline;font-weight:600}/* Shared interaction and reading styles */
+:root{--rail-focus:#683bb0;--rail-secondary:#605866;--rail-rule:#d8cedd}
+.skip-content{position:fixed;z-index:30;top:8px;left:12px;transform:translateY(-160%);padding:12px 18px;background:white;color:#402753;border-radius:9px}
+.skip-content:focus{transform:none}
+:where(button,a,input,select,[tabindex]):focus-visible,.inputwrap :is(input,select):focus-visible{outline:3px solid var(--rail-focus);outline-offset:3px}
+.side :focus-visible{outline-color:#f6d283}
+:where(input,button,a,select){scroll-margin-block:90px 18px}
+.page{max-width:1180px}.section-panel{width:100%}.section-panel>h1,.page>.section-heading h1{font:normal clamp(28px,4vw,40px)/1.15 Georgia,serif}
+.search-card{padding:0;overflow:visible}.search-head{position:relative;isolation:isolate;overflow:hidden;border-radius:13px 13px 0 0;padding:clamp(20px,3vw,34px);margin:0;background:linear-gradient(110deg,#2f233d,#50314e 74%,#774754);color:white}
+.search-head h1{margin:0;position:relative;z-index:1}.search-head::after{content:'';position:absolute;right:-4%;bottom:-67px;width:42%;height:125px;border:1px solid #dcba8580;transform:rotate(-17deg);border-radius:50%;box-shadow:0 -9px 0 -8px #d9b57e,0 -19px 0 -18px #d9b57e;pointer-events:none}
+.search-card .fields{padding:clamp(16px,3vw,32px)}
+.field label,.passengers label{font-size:12px;color:var(--rail-secondary)}.inputwrap :is(input,select),.passengers :is(input,select),.section-form input,.coach-select{min-height:46px;border-color:var(--rail-rule);font-size:15px}
+.search-btn,.primary,.secondary,.section-btn,.book-btn,.iconbtn,.close,.nav button{min-height:44px}.iconbtn,.close{min-width:44px}.search-btn{height:46px}.section-btn,.book-btn{font-size:13px}.section-card h3,.train-name b{font-size:16px}.section-card p,.section-heading p,.section-row p,.station small,.legend,.train-foot small,.train-name small{font-size:13px;line-height:1.5;color:var(--rail-secondary)}.station b,.ticket-pnr,.seat,.train-num{font-variant-numeric:tabular-nums}.seat{height:44px;font-size:13px}.seat.selected{border:2px solid #65369f}.seat:disabled{cursor:not-allowed}.pay-option{font-size:14px;min-height:48px}.section-form input{flex:1 1 auto}.matches{margin-top:16px}.page [role=status]:not(:empty){line-height:1.6}.section-panel>[role=status]{background:#f7f4fa;border-left:3px solid #ab82b6;padding:14px 16px;margin:15px 0}.profile{min-height:56px}.side{overscroll-behavior:contain}
+@media(max-width:850px){.side:not(.open){visibility:hidden}.side.open{visibility:visible}}
+@media(max-width:580px){.passengers{grid-template-columns:minmax(0,1fr)}.page{padding-inline:14px}.section-form input{flex:none;width:100%}.page .section-row{gap:8px;flex-wrap:wrap}.modal-actions{gap:10px;flex-wrap:wrap}.section-form button{min-height:44px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}/* TicketXpress's ambient canvas stays behind all interactive surfaces. */
+body{background:#faf4f7}
+.main{position:relative;isolation:isolate;background:linear-gradient(135deg,#fffaf1 0%,#fbf6fc 45%,#f3eefb 100%)}
+.main::before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(ellipse at 84% 17%,#a674d527,transparent 48%),
+             radial-gradient(ellipse at 18% 65%,#f398a52b,transparent 49%),
+             radial-gradient(ellipse at 78% 90%,#f2c16332,transparent 46%);
+  animation:railora-drift 24s ease-in-out infinite alternate;
+}
+@keyframes railora-drift{from{transform:translate3d(-1%,0,0) scale(1.05)}to{transform:translate3d(1%,-1%,0) scale(1.05)}}.side{background:linear-gradient(160deg,#342541 0%,#261f35 57%,#39263b 100%)}
+.topbar{background:rgba(255,253,255,.94);border-bottom-color:#e4d6df}
+.search-head{background:linear-gradient(105deg,#32253f,#603453 65%,#884759)}
+.search-card,.train,.section-card,.modal,.coach-box,.section-panel>[role=status]{background-color:#fff}
+@media(prefers-reduced-motion:reduce){.main::before{animation:none}}.main{min-height:100vh;min-height:100dvh;overflow-x:clip}.station small,.duration,.train-num,.train-foot small,.section-heading p,.footer-note,.modal-train small,.legend,.section-card small,.crumb,.sort,.inputwrap input::placeholder,.section-form input::placeholder{color:#655d6c}
+.avail span{color:#126e50}.avail span.wait{color:#87520d}.tag{color:#536516}.seat:disabled{color:#665e6c}.nav .count{color:#86531a}.profile small{color:#eadfef}
+/* Swiss railway signage: common type, spacing and rules across all journeys. */
+:root{--ink:#211c2b;--signal:#ad264e;--rule:#d3ccd6;--rail-type:"Helvetica Neue",Arial,sans-serif}
+body,button,input,select{font-family:var(--rail-type)}
+.brand{font:750 31px/1 var(--rail-type);letter-spacing:-1.7px}
+.side{background:#231e2b}.nav-title{letter-spacing:.16em}.nav button{border-radius:5px}.nav button.active{background:#44354f}.topbar{border-bottom:1px solid var(--rule)}
+.page{padding-top:clamp(20px,4vw,54px)}.search-card,.section-card,.train,.modal,.widget,.coach-box{border-radius:7px;box-shadow:none;border-color:var(--rule)}
+.search-card{border:1px solid var(--rule);border-top:5px solid #292431;margin-bottom:16px}
+.search-head{min-height:clamp(115px,13vw,184px);padding:clamp(20px,3.4vw,46px);background:#fff;color:var(--ink);border-radius:0;border-bottom:1px solid var(--rule)}
+.search-head::after{display:none}.search-head h1,.section-heading h1,.page .section-heading h1,.section-panel>h1,.section-card h1,.modal-head h2{font:750 clamp(28px,4vw,54px)/1.04 var(--rail-type);letter-spacing:-.055em}
+.search-head h1{font-size:clamp(34px,4.8vw,72px);max-width:65%}.search-head h1 span{color:var(--signal)}
+.rail-diagram{position:absolute;inset:0 0 0 auto;width:34%;overflow:hidden;transform:translateZ(0);pointer-events:none}
+.rail-diagram i{position:absolute;width:160%;height:34%;border:0 solid #ab3254;border-width:0 0 6px 6px;border-radius:0 0 0 25px;transform:rotate(-24deg);left:9%;top:-1%}
+.rail-diagram i:nth-child(2){top:22%;left:4%;border-color:#7c599a}.rail-diagram i:nth-child(3){top:45%;left:-1%;border-color:#d6a43a}
+.rail-diagram i::after{content:"";position:absolute;bottom:-9px;left:32%;width:8px;height:8px;border-radius:50%;border:2px solid #302934;background:white}
+.search-card .fields{padding:clamp(18px,3.4vw,46px)}.field label{letter-spacing:.08em;font-size:11px;color:#514958}
+.inputwrap :is(input,select),.passengers :is(input,select),.coach-select,.section-form input{border-radius:5px;background:#fcfbfd;border-color:#bcb4c2}
+.primary,.search-btn{border-radius:5px;background:var(--signal);box-shadow:none}.primary:hover,.search-btn:hover{background:#902240}.section-btn,.secondary,.book-btn,.pay-option,.seat,.avail{border-radius:5px}
+.travel-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.travel-tools button{min-width:0;border:1px solid var(--rule);border-top:3px solid #775591;text-align:left;border-radius:4px;padding:clamp(14px,2vw,24px);background:#fff;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:650;font-size:clamp(14px,1.4vw,19px);color:var(--ink)}
+.travel-tools button:nth-child(2){border-top-color:#b13759}.travel-tools button:nth-child(3){border-top-color:#d3a13d}.travel-tools button:hover{background:#f9f5fc;border-color:#9a849f}
+.travel-tools i{font:normal 18px Arial;color:#70537c}.section-card h3,.train-name b,.section-row h2,.widget-title b{font-family:var(--rail-type)}.ticket-pnr{border-radius:3px;background:#f4eef7}.confirmed-ticket{border-top:5px solid #684480}
+@media(max-width:580px){.travel-tools{grid-template-columns:1fr;gap:0;border:1px solid var(--rule);border-radius:5px;overflow:hidden}.travel-tools button{border:0;border-bottom:1px solid var(--rule);border-radius:0;padding:14px 18px}.travel-tools button:last-child{border-bottom:0}.rail-diagram{width:29%}.search-head{min-height:104px}.search-head h1{max-width:72%}}:root{color-scheme:dark;--ink:#f8fafc;--muted:#acb2c0;--line:#27272a;--rule:#34343d;--rail-rule:#393943;--rail-secondary:#b7bdc9;--paper:#121216;--wash:#09090b;--violet:#70dedf;--red:#ffa6b3;--yellow:#f4c978;--green:#57e4af;--rail-focus:#5ee3ee;--signal:#06b6d4}
+body,.shell,.main{background:#09090b;color:var(--ink);font-family:Arial,Helvetica,sans-serif}.shell,.shell.sidebar-hidden{display:block;max-width:none}.main::before{background:radial-gradient(ellipse at 55% 16%,#10303780,transparent 58%);animation:none;transform:none}.page{max-width:1050px;padding-top:36px}.shell .side,.shell.sidebar-hidden .side{display:none!important}.shell .side.open{display:flex!important;position:fixed;left:0;top:0;visibility:visible;z-index:9;width:min(276px,85vw);background:#121216;border-right:1px solid var(--line)}.brand-mark,.avatar,.rail-logo{background:#123337!important;color:#78e6dc!important}.nav button.active,.nav button:hover{background:#143236;color:#99f6e4;box-shadow:none}.nav-title,.profile small{color:#b4bfca}
+.journey-header{position:sticky;top:0;z-index:4;background:#09090be3;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.journey-nav{max-width:1216px;padding:0 32px;min-height:76px;display:flex;align-items:center;gap:10px;margin:auto}.journey-brand{display:flex;align-items:center;gap:12px;font-size:25px;letter-spacing:-1.3px;font-weight:700}.journey-brand span{display:grid;place-items:center;width:39px;height:39px;background:linear-gradient(145deg,#073442,#133127);border:1px solid #285452;border-radius:12px;color:#90f6ee}.journey-brand svg{width:23px}.journey-nav nav{margin-left:auto;display:flex;gap:6px}.journey-nav nav a{padding:14px 15px;border-radius:8px;color:#c4c6cf}.journey-nav nav a:hover,.journey-nav nav a[aria-current]{background:#113033;color:#96edeb}
+.section-card,.train,.modal,.widget,.coach-box,.search-card,.passenger-form,.confirmed-ticket,.modal-train{background:#121216;color:#f8fafc;border:1px solid #27272a;border-radius:16px;box-shadow:0 12px 36px #0003}.section-heading h1,.section-panel h1,.section-card h1,.search-head h1{color:#f8fafc;letter-spacing:-.045em}.section-heading p,.section-card p,.section-card small,.station small,.legend,.train-foot small,.train-name small,.duration,.field label,.passengers label,.eyebrow,.train-num,.footer-note{color:#b4bac6}.search-head,.travel-tools button,.inputwrap :is(input,select),.modal input,.modal select,.section-card :is(input,select),.coach-select,.sort,.seat,.avail,.secondary,.iconbtn,.close,.section-form input,.passengers :is(input,select),.pay-option,.settings-row select{background:#19191f;color:#ebeff4;border-color:#3b3b46}.primary,.search-btn{background:linear-gradient(105deg,#06b6d4,#23cfce 55%,#10b981);color:#04191d;border-radius:10px;box-shadow:0 4px 19px #06b6d421}.primary:hover,.search-btn:hover{background:linear-gradient(105deg,#25c5df,#32daa3)}.section-btn,.book-btn,.swap,.seat.selected,.pay-option:has(input:checked),.avail.chosen,.avail:hover,.ticket-pnr,.tag,.section-panel>[role=status]{background:#102d32;color:#99f6e4;border-color:#28606a}.seat.taken{background:#232329;color:#92949e}.avail span{color:#67e8b0}.avail span.wait,.status[style]{color:#f1c780!important}.avail span.rac{color:#a5ddf5}.seatmap,.ticket-pnr strong{font-variant-numeric:tabular-nums}.ticket-pnr{border:1px solid #24565b}.confirmed-ticket{border-top:3px solid #10b981}.section-card fieldset,.settings-row,.train-foot,.confirmed-ticket li{border-color:#34343d}.section-card .switch.on{background:#147b73}.toast{background:#173539;color:#f0fffb}.overlay{background:#000b}.profile{background:none}.nav .count{background:#183d3d;color:#8df3dc}.modal-actions button,.pay-option{min-height:44px}.legend .chosen{background:#102d32;border-color:#61ded2}
+@media(max-width:600px){.journey-nav{display:grid;grid-template-columns:1fr auto;padding:12px 16px 5px;gap:5px}.journey-nav nav{grid-column:1/-1;grid-row:2;margin:0;justify-content:space-between}.journey-nav nav a{font-size:13px}.journey-nav #menuBtn{grid-column:2;grid-row:1}.page{padding-top:24px}}#journeyDrawer{position:fixed;inset:0 auto 0 0;margin:0;width:min(300px,85vw);height:100dvh;max-height:none;max-width:none;padding:0;background:#121216;border:0;border-right:1px solid #303039;color:#f8fafc}
+#journeyDrawer::backdrop{background:#0009}
+#journeyDrawer[open] #sidebar{position:relative;display:flex!important;inset:auto;width:100%;height:100%;visibility:visible;box-shadow:none}
+.drawer-dismiss,#menuBtn{border:1px solid #294147;background:#132226;color:#adf4ef;border-radius:10px;width:44px;height:44px}
+.drawer-dismiss{position:absolute;right:14px;top:20px;font-size:24px}
+.journey-nav{display:flex;min-height:64px;padding:10px 20px;justify-content:space-between}
+.journey-nav{justify-content:flex-start!important;gap:14px}#menuBtn{order:-1}.heart{margin-left:auto}.train-foot{justify-content:flex-end}
+#seatGrid{padding:28px 18px;border:5px double #60818a;border-radius:42px 42px 25px 25px;background:linear-gradient(90deg,#19232b 44%,#32404b 45%,#27333b 55%,#19232b 56%);gap:14px 8px;perspective:800px}
+#seatGrid .seat{background:linear-gradient(#345363,#172f39);border:1px solid #577785;border-bottom:6px solid #102128;border-radius:8px 8px 12px 12px;box-shadow:0 4px 2px #0008;transform:rotateX(9deg);color:#f0fafa}
+#seatGrid .seat:nth-child(4n+2){margin-right:7px}#seatGrid .seat:nth-child(4n+3){margin-left:7px}
+#seatGrid .seat:disabled,.legend .occupied{background:linear-gradient(#993f50,#682637);border-color:#be596b;color:#fff}#seatGrid .seat.selected{background:#10696a;border-color:#43cfbf}
+.pay-progress{padding:16px;color:#7ceadb;text-align:center}.pay-progress:before{content:"";display:inline-block;width:16px;height:16px;border:2px solid #286568;border-top-color:#71ede5;border-radius:50%;margin-right:8px;animation:spin .7s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+@media print{.journey-header,.ticket-actions,.skip-content,.toast{display:none!important}.main,.main:before,.confirmed-ticket{background:white!important;color:black!important}.confirmed-ticket *{color:black!important}.page{padding:0}.ticket-pnr{background:white}}
+ .composition{display:flex;flex-wrap:wrap;gap:10px;border:0;padding:10px 0}.composition legend{font-weight:700}.composition label{display:flex;align-items:center;gap:6px;border:1px solid #40515a;border-radius:8px;padding:12px;background:#182329;cursor:pointer}.composition label:has(:checked){border-color:#48c7ca;background:#163638}.composition input{accent-color:#42d5ca}</style>
+<link rel="stylesheet" href="./common-menu.css"><link rel="stylesheet" href="./improvements.css"><link rel="stylesheet" href="./ticket-documents.css"><script src="./ticket-documents.js"></script><link rel="stylesheet" href="./app-hubs.css"><script src="./app-hubs.js"></script><link rel="icon" href="./railora-logo.webp" type="image/webp"></head>
+<body><a class="skip-content" href="#pageRoot" onclick="event.preventDefault();document.getElementById('pageRoot').focus()">Skip to main content</a>
+<div class="shell">
+<dialog id="journeyDrawer" aria-label="Main navigation"><aside class="side" id="sidebar"><button class="drawer-dismiss" aria-label="Close navigation">×</button><a class="brand" href="#explore" aria-label="TicketXpress train search"><img class="railora-logo" src="./railora-logo.webp" width="44" height="44" alt=""><b class="tx-wordmark">Ticket<i>X</i>press</b></a>
+<div class="nav-title">MENU</div><nav class="nav"><button class="active" data-tab="Explore"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Book Tickets</button><button data-tab="My bookings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v14H4zM8 9h8m-8 4h5"/><path d="M7 3v4m10-4v4"/></svg>My bookings <span class="count">2</span></button><button data-tab="Live tracking"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Live Status</button><button data-tab="PNR status"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h14v16H5zM8 8h8m-8 4h8m-8 4h5"/></svg>PNR Check</button></nav>
+<div class="nav-title" style="margin-top:22px">PREFERENCES</div><nav class="nav"><button data-tab="Saved routes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-5 7-11a7 7 0 1 0-14 0c0 6 7 11 7 11z"/><circle cx="12" cy="10" r="2"/></svg>Saved routes</button><button data-tab="Settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-1.8 3.1-.2-.1a1.7 1.7 0 0 0-1.8 0l-.2.1h-3.6l-.1-.2a1.7 1.7 0 0 0-1.5-.9 1.7 1.7 0 0 0-.9.3l-.2.1-3.1-1.8.1-.2a1.7 1.7 0 0 0 0-1.8l-.1-.2v-3.6l.2-.1a1.7 1.7 0 0 0 .6-2.4l-.1-.2 1.8-3.1.2.1a1.7 1.7 0 0 0 1.8 0l.2-.1h3.6l.1.2a1.7 1.7 0 0 0 2.4.6l.2-.1 3.1 1.8-.1.2a1.7 1.7 0 0 0 0 1.8l.1.2v3.6z"/></svg>Settings</button><button data-tab="Help & support"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 4.4 1.6c-1.1 1.1-1.9 1.3-1.9 3m0 3h.01"/></svg>Help & support</button></nav>
+<div class="side-bottom"><button class="profile" onclick="navTo('Profile')" aria-label="Edit traveller profile"><span class="avatar">R</span><span><b id="profileName">Traveller</b><small>Edit profile</small></span><span class="dots">›</span></button></div></aside></dialog>
+<main class="main"><header class="journey-header"><div class="journey-nav"><a class="journey-brand" href="./"><img class="railora-logo" src="./railora-logo.webp" width="44" height="44" alt=""><b class="tx-wordmark">Ticket<i>X</i>press</b></a><button class="iconbtn" id="menuBtn" aria-controls="journeyDrawer" aria-haspopup="dialog" aria-label="Open navigation"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></header><span id="crumbPage" hidden></span><button class="userlabel" hidden></button>
+<div class="page" id="pageRoot" tabindex="-1"><section class="search-card"><div class="search-head"><h1>Find your train<span aria-hidden="true">.</span></h1><div class="rail-diagram" aria-hidden="true"><i></i><i></i><i></i></div></div><div class="fields"><div class="field"><label for="from">FROM</label><div class="inputwrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="10" r="3"/><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0z"/></svg><input id="from" value="New Delhi" list="stations" aria-label="From station"></div></div><button class="swap" id="swap" aria-label="Swap stations"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 7h12l-3-3m1 13H5l3 3"/></svg></button><div class="field"><label for="to">TO</label><div class="inputwrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="10" r="3"/><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0z"/></svg><input id="to" value="Mumbai Central" list="stations" aria-label="To station"></div></div><div class="field"><label for="date">JOURNEY DATE</label><div class="inputwrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg><input id="date" type="date" value="2026-12-30" aria-label="Journey date"></div></div><div class="field"><label for="class">CLASS</label><div class="inputwrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v13M4 14h16M8 10h.01M16 10h.01"/></svg><select id="class"><option>All Classes</option><option>Sleeper (SL)</option><option>AC 3 Tier (3A)</option><option>AC 2 Tier (2A)</option><option>AC First Class (1A)</option></select></div></div><button class="search-btn" id="search">Search trains &nbsp;→</button></div><datalist id="stations"><option>New Delhi</option><option>Hazrat Nizamuddin</option><option>Mumbai Central</option><option>Chhatrapati Shivaji Maharaj Terminus</option><option>Bengaluru City</option><option>Chennai Central</option><option>Howrah Junction</option><option>Jaipur Junction</option><option>Agra Cantt</option><option>Pune Junction</option><option>Ahmedabad Junction</option></datalist></section>
+<nav class="travel-tools" aria-label="Journey tools">
+<button onclick="navTo('My bookings')"><span>My bookings</span><i aria-hidden="true">↗</i></button>
+<button onclick="navTo('Live tracking')"><span>Live tracking</span><i aria-hidden="true">↗</i></button>
+<button onclick="navTo('PNR status')"><span>PNR status</span><i aria-hidden="true">↗</i></button>
+</nav>
+<div class="grid-main" hidden><section><button class="section-btn" style="margin-bottom:16px" onclick="navTo('Explore')">← Edit search</button><div class="section-row"><div><h2 id="resultTitle">Trains from New Delhi to Mumbai</h2><p id="resultSub">Demo timetable · 8 trains</p></div><select class="sort" id="sort"><option>Sort: Recommended</option><option>Departure: earliest</option><option>Duration: shortest</option><option>Fare: lowest</option></select></div><div id="trainList"></div></section>
+</div><div class="footer-note">Train schedules and availability shown are sample data for demonstration. Always verify before travel.</div></div></main></div>
+<div class="overlay" id="booking"><div class="modal"><div class="modal-head"><h2 id="modalTitle">Complete your booking</h2><button class="close" data-close aria-label="Close">×</button></div><div id="modalBody"></div></div></div><div class="overlay" id="login"><div class="modal" style="max-width:400px"><div class="modal-head"><h2>Welcome to TicketXpress</h2><button class="close" data-close>×</button></div><p style="color:#85838f;font-size:12px;margin-top:-8px">Sign in to manage your journeys and bookings.</p><label style="font-size:11px;font-weight:700">Mobile number</label><input id="phone" type="tel" placeholder="10-digit mobile number" style="width:100%;height:42px;border:1px solid #e9e8ee;border-radius:8px;padding:0 11px;margin:7px 0" maxlength="10"><div class="msg" id="loginMsg"></div><button class="primary" style="width:100%;margin-top:7px" id="sendOtp">Continue with OTP</button><p style="font-size:9px;color:#aaa;text-align:center">By continuing, you agree to our Terms & Privacy Policy.</p></div></div><div class="overlay" id="settings"><div class="modal" style="max-width:440px"><div class="modal-head"><h2>Settings</h2><button class="close" data-close>×</button></div><div class="settings-row"><span>Journey reminders</span><button class="switch on"></button></div><div class="settings-row"><span>Fare drop alerts</span><button class="switch on"></button></div><div class="settings-row"><span>WhatsApp updates</span><button class="switch"></button></div><div class="settings-row"><span>Language</span><select style="border:1px solid var(--line);padding:7px;border-radius:7px"><option>English</option><option>हिन्दी</option></select></div><div class="settings-row"><span>Default class</span><select style="border:1px solid var(--line);padding:7px;border-radius:7px"><option>All Classes</option><option>Sleeper</option><option>AC 3 Tier</option></select></div></div></div><div class="toast" role="status" id="toast"></div>
+<script>const directoryTimetables = {
+  "12129": {
+    "stops": [
+      [
+        "Pune Jn PUNE",
+        "Start",
+        "18:35"
+      ],
+      [
+        "Daund Chord Lin DDCC",
+        "19:53",
+        "19:55"
+      ],
+      [
+        "Ahilyanagar ANG",
+        "21:12",
+        "21:15"
+      ],
+      [
+        "Belapur BAP",
+        "22:17",
+        "22:20"
+      ],
+      [
+        "Kopargaon KPG",
+        "23:12",
+        "23:15"
+      ],
+      [
+        "Manmad Jn MMR",
+        "00:25",
+        "00:30"
+      ],
+      [
+        "Jalgaon Jn JL",
+        "02:30",
+        "02:32"
+      ],
+      [
+        "Bhusaval Jn BSL",
+        "03:10",
+        "03:15"
+      ],
+      [
+        "Malkapur MKU",
+        "04:03",
+        "04:05"
+      ],
+      [
+        "Shegaon SEG",
+        "04:49",
+        "04:50"
+      ],
+      [
+        "Akola Jn AK",
+        "05:20",
+        "05:25"
+      ],
+      [
+        "Badnera Jn BD",
+        "06:35",
+        "06:38"
+      ],
+      [
+        "Wardha Jn WR",
+        "08:02",
+        "08:05"
+      ],
+      [
+        "Nagpur NGP",
+        "09:50",
+        "09:55"
+      ],
+      [
+        "Bhandara Road BRD",
+        "10:38",
+        "10:40"
+      ],
+      [
+        "Tumsar Road TMR",
+        "10:53",
+        "10:55"
+      ],
+      [
+        "Gondia Jn G",
+        "11:33",
+        "11:35"
+      ],
+      [
+        "Dongargarh DGG",
+        "12:28",
+        "12:30"
+      ],
+      [
+        "Raj Nandgaon RJN",
+        "12:58",
+        "13:00"
+      ],
+      [
+        "Durg DURG",
+        "13:55",
+        "14:00"
+      ],
+      [
+        "Raipur Jn R",
+        "14:35",
+        "14:40"
+      ],
+      [
+        "Bhatapara BYT",
+        "15:30",
+        "15:32"
+      ],
+      [
+        "Bilaspur Jn BSP",
+        "16:20",
+        "16:35"
+      ],
+      [
+        "Champa Jn CPH",
+        "17:20",
+        "17:22"
+      ],
+      [
+        "Raigarh RIG",
+        "18:20",
+        "18:22"
+      ],
+      [
+        "Brajrajnagar BRJN",
+        "19:15",
+        "19:17"
+      ],
+      [
+        "Jharsuguda Jn JSG",
+        "19:50",
+        "19:52"
+      ],
+      [
+        "Rajgangpur GP",
+        "20:44",
+        "20:45"
+      ],
+      [
+        "Rourkela ROU",
+        "21:10",
+        "21:18"
+      ],
+      [
+        "Chakradharpur CKP",
+        "22:42",
+        "22:47"
+      ],
+      [
+        "Tatanagar Jn TATA",
+        "23:40",
+        "23:45"
+      ],
+      [
+        "Kharagpur Jn KGP",
+        "02:05",
+        "02:10"
+      ],
+      [
+        "Howrah Jn HWH",
+        "05:25",
+        "End"
+      ]
+    ],
+    "source": "https://www.confirmtkt.com/train-schedule/12129-Azad-Hind-Exp",
+    "name": "Azad Hind Express",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "classes": [
+      "SL",
+      "3A",
+      "2A"
+    ]
+  },
+  "12130": {
+    "stops": [
+      [
+        "Howrah Jn HWH",
+        "Start",
+        "21:40"
+      ],
+      [
+        "Kharagpur Jn KGP",
+        "23:15",
+        "23:20"
+      ],
+      [
+        "Ghatsila GTS",
+        "00:31",
+        "00:32"
+      ],
+      [
+        "Tatanagar Jn TATA",
+        "01:25",
+        "01:32"
+      ],
+      [
+        "Chakradharpur CKP",
+        "02:22",
+        "02:27"
+      ],
+      [
+        "Rourkela ROU",
+        "03:52",
+        "04:00"
+      ],
+      [
+        "Rajgangpur GP",
+        "04:26",
+        "04:27"
+      ],
+      [
+        "Jharsuguda Jn JSG",
+        "05:45",
+        "05:47"
+      ],
+      [
+        "Brajrajnagar BRJN",
+        "06:06",
+        "06:08"
+      ],
+      [
+        "Raigarh RIG",
+        "06:46",
+        "06:48"
+      ],
+      [
+        "Champa Jn CPH",
+        "07:47",
+        "07:49"
+      ],
+      [
+        "Bilaspur Jn BSP",
+        "09:00",
+        "09:15"
+      ],
+      [
+        "Bhatapara BYT",
+        "09:53",
+        "09:55"
+      ],
+      [
+        "Raipur Jn R",
+        "10:50",
+        "10:55"
+      ],
+      [
+        "Durg DURG",
+        "11:40",
+        "11:45"
+      ],
+      [
+        "Raj Nandgaon RJN",
+        "12:04",
+        "12:06"
+      ],
+      [
+        "Dongargarh DGG",
+        "12:29",
+        "12:31"
+      ],
+      [
+        "Gondia Jn G",
+        "13:38",
+        "13:40"
+      ],
+      [
+        "Tumsar Road TMR",
+        "14:14",
+        "14:16"
+      ],
+      [
+        "Bhandara Road BRD",
+        "14:30",
+        "14:32"
+      ],
+      [
+        "Nagpur NGP",
+        "15:50",
+        "15:55"
+      ],
+      [
+        "Wardha Jn WR",
+        "16:58",
+        "17:00"
+      ],
+      [
+        "Badnera Jn BD",
+        "18:37",
+        "18:40"
+      ],
+      [
+        "Akola Jn AK",
+        "19:37",
+        "19:40"
+      ],
+      [
+        "Shegaon SEG",
+        "20:09",
+        "20:10"
+      ],
+      [
+        "Malkapur MKU",
+        "20:54",
+        "20:55"
+      ],
+      [
+        "Bhusaval Jn BSL",
+        "21:55",
+        "22:00"
+      ],
+      [
+        "Jalgaon Jn JL",
+        "22:30",
+        "22:32"
+      ],
+      [
+        "Manmad Jn MMR",
+        "00:30",
+        "00:35"
+      ],
+      [
+        "Kopargaon KPG",
+        "01:32",
+        "01:35"
+      ],
+      [
+        "Belapur BAP",
+        "02:17",
+        "02:20"
+      ],
+      [
+        "Ahilyanagar ANG",
+        "03:27",
+        "03:30"
+      ],
+      [
+        "Daund Chord Lin DDCC",
+        "05:17",
+        "05:20"
+      ],
+      [
+        "Pune Jn PUNE",
+        "07:00",
+        "End"
+      ]
+    ],
+    "source": "https://www.confirmtkt.com/train-schedule/12130-Azad-Hind-Exp",
+    "name": "Azad Hind Express",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "classes": [
+      "SL",
+      "3A",
+      "2A"
+    ]
+  },
+  "12951": {
+    "stops": [
+      [
+        "Mumbai Central MMCT",
+        "Start",
+        "17:00"
+      ],
+      [
+        "Borivali BVI",
+        "17:20",
+        "17:22"
+      ],
+      [
+        "Surat ST",
+        "19:43",
+        "19:48"
+      ],
+      [
+        "Vadodara Jn BRC",
+        "21:06",
+        "21:16"
+      ],
+      [
+        "Ratlam Jn RTM",
+        "00:25",
+        "00:28"
+      ],
+      [
+        "Nagda Jn NAD",
+        "01:08",
+        "01:10"
+      ],
+      [
+        "Kota Jn KOTA",
+        "03:15",
+        "03:20"
+      ],
+      [
+        "New Delhi NDLS",
+        "08:32",
+        "End"
+      ]
+    ],
+    "source": "https://www.confirmtkt.com/train-schedule/12951-NDLS-TEJAS-RAJ",
+    "name": "Tejas Rajdhani Express",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "classes": [
+      "3A",
+      "2A",
+      "1A"
+    ]
+  },
+  "12952": {
+    "stops": [
+      [
+        "New Delhi NDLS",
+        "Start",
+        "16:55"
+      ],
+      [
+        "Kota Jn KOTA",
+        "21:30",
+        "21:40"
+      ],
+      [
+        "Nagda Jn NAD",
+        "23:57",
+        "23:59"
+      ],
+      [
+        "Ratlam Jn RTM",
+        "00:30",
+        "00:33"
+      ],
+      [
+        "Vadodara Jn BRC",
+        "03:40",
+        "03:50"
+      ],
+      [
+        "Surat ST",
+        "05:13",
+        "05:18"
+      ],
+      [
+        "Borivali BVI",
+        "07:38",
+        "07:40"
+      ],
+      [
+        "Mumbai Central MMCT",
+        "08:35",
+        "End"
+      ]
+    ],
+    "source": "https://www.confirmtkt.com/train-schedule/12952",
+    "name": "Tejas Rajdhani Express",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "classes": [
+      "3A",
+      "2A",
+      "1A"
+    ]
+  },
+  "12961": {
+    "stops": [
+      [
+        "Mumbai Central MMCT",
+        "Start",
+        "20:55"
+      ],
+      [
+        "Borivali BVI",
+        "21:21",
+        "21:24"
+      ],
+      [
+        "Vapi VAPI",
+        "22:48",
+        "22:50"
+      ],
+      [
+        "Valsad BL",
+        "23:08",
+        "23:10"
+      ],
+      [
+        "Navsari NVS",
+        "23:33",
+        "23:35"
+      ],
+      [
+        "Surat ST",
+        "00:22",
+        "00:27"
+      ],
+      [
+        "Ankleshwar Jn AKV",
+        "00:58",
+        "01:00"
+      ],
+      [
+        "Bharuch Jn BH",
+        "01:10",
+        "01:12"
+      ],
+      [
+        "Vadodara Jn BRC",
+        "02:02",
+        "02:12"
+      ],
+      [
+        "Godhra Jn GDA",
+        "03:11",
+        "03:13"
+      ],
+      [
+        "Dahod DHD",
+        "04:01",
+        "04:03"
+      ],
+      [
+        "Meghnagar MGN",
+        "04:26",
+        "04:28"
+      ],
+      [
+        "Thandla Rd THDR",
+        "04:38",
+        "04:39"
+      ],
+      [
+        "Bamnia BMI",
+        "05:09",
+        "05:10"
+      ],
+      [
+        "Ratlam Jn RTM",
+        "05:50",
+        "05:55"
+      ],
+      [
+        "Khachrod KUH",
+        "06:19",
+        "06:21"
+      ],
+      [
+        "Nagda Jn NAD",
+        "06:38",
+        "06:40"
+      ],
+      [
+        "Ujjain Jn UJN",
+        "07:30",
+        "07:35"
+      ],
+      [
+        "Dewas DWX",
+        "08:10",
+        "08:12"
+      ],
+      [
+        "Indore Jn Bg INDB",
+        "09:05",
+        "End"
+      ]
+    ],
+    "source": "https://www.confirmtkt.com/train-schedule/12961-Avantika-Exp",
+    "name": "Avantika Express",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "classes": [
+      "SL",
+      "3A",
+      "2A"
+    ]
+  },
+  "12962": {
+    "stops": [
+      [
+        "Indore Jn Bg INDB",
+        "Start",
+        "17:45"
+      ],
+      [
+        "Dewas DWX",
+        "18:11",
+        "18:13"
+      ],
+      [
+        "Ujjain Jn UJN",
+        "18:50",
+        "18:55"
+      ],
+      [
+        "Nagda Jn NAD",
+        "19:48",
+        "19:50"
+      ],
+      [
+        "Khachrod KUH",
+        "20:00",
+        "20:02"
+      ],
+      [
+        "Ratlam Jn RTM",
+        "20:30",
+        "20:35"
+      ],
+      [
+        "Bamnia BMI",
+        "21:13",
+        "21:14"
+      ],
+      [
+        "Thandla Rd THDR",
+        "21:36",
+        "21:37"
+      ],
+      [
+        "Meghnagar MGN",
+        "21:44",
+        "21:46"
+      ],
+      [
+        "Dahod DHD",
+        "22:10",
+        "22:12"
+      ],
+      [
+        "Godhra Jn GDA",
+        "23:35",
+        "23:37"
+      ],
+      [
+        "Vadodara Jn BRC",
+        "00:30",
+        "00:38"
+      ],
+      [
+        "Bharuch Jn BH",
+        "01:23",
+        "01:25"
+      ],
+      [
+        "Surat ST",
+        "02:29",
+        "02:34"
+      ],
+      [
+        "Navsari NVS",
+        "02:58",
+        "03:00"
+      ],
+      [
+        "Valsad BL",
+        "03:25",
+        "03:30"
+      ],
+      [
+        "Vapi VAPI",
+        "03:38",
+        "03:40"
+      ],
+      [
+        "Borivali BVI",
+        "05:32",
+        "05:35"
+      ],
+      [
+        "Mumbai Central MMCT",
+        "06:40",
+        "End"
+      ]
+    ],
+    "source": "https://www.confirmtkt.com/train-schedule/12962-Avantika-Exp",
+    "name": "Avantika Express",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "classes": [
+      "SL",
+      "3A",
+      "2A"
+    ]
+  },
+  "20607": {
+    "stops": [
+      [
+        "Mgr Chennai Ctl MAS",
+        "Start",
+        "05:50"
+      ],
+      [
+        "Katpadi Jn KPD",
+        "07:13",
+        "07:15"
+      ],
+      [
+        "KSR Bengaluru SBC",
+        "10:00",
+        "10:05"
+      ],
+      [
+        "Mysuru Jn MYS",
+        "12:20",
+        "End"
+      ]
+    ],
+    "source": "https://www.confirmtkt.com/train-schedule/20607-MYS-VANDEBHARAT",
+    "name": "Vande Bharat Express",
+    "days": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20608": {
+    "stops": [
+      [
+        "Mysuru Jn MYS",
+        "Start",
+        "13:05"
+      ],
+      [
+        "KSR Bengaluru SBC",
+        "14:45",
+        "14:50"
+      ],
+      [
+        "Katpadi Jn KPD",
+        "17:33",
+        "17:35"
+      ],
+      [
+        "Mgr Chennai Ctl MAS",
+        "19:20",
+        "End"
+      ]
+    ],
+    "source": "https://www.confirmtkt.com/train-schedule/20608-MAS-VANDEBHARAT",
+    "name": "Vande Bharat Express",
+    "days": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  }
+};
+</script><script>
+const trains=[
+ {n:'12952',name:'Mumbai Rajdhani Express',tag:'SUPERFAST',from:'16:55',to:'08:35',duration:'15h 40m',days:'Daily',fare:1845,types:[['3A','AVL 42','ok'],['2A','AVL 18','ok'],['1A','RAC 04','rac'],['3E','WL 12','wait']]},
+ {n:'12954',name:'August Kranti Rajdhani',tag:'SUPERFAST',from:'17:15',to:'09:45',duration:'16h 30m',days:'Daily',fare:1920,types:[['3A','AVL 16','ok'],['2A','RAC 02','rac'],['1A','WL 06','wait'],['3E','AVL 28','ok']]},
+ {n:'12910',name:'Garib Rath Express',tag:'POPULAR',from:'15:35',to:'09:05',duration:'17h 30m',days:'Mon, Wed, Fri, Sun',fare:1120,types:[['3A','AVL 08','ok'],['2A','—','wait'],['SL','WL 24','wait'],['3E','RAC 09','rac']]},
+ {n:'12926',name:'Paschim Superfast Express',tag:'DAILY',from:'16:45',to:'11:15',duration:'18h 30m',days:'Daily',fare:995,types:[['3A','RAC 14','rac'],['2A','WL 03','wait'],['SL','AVL 63','ok'],['3E','AVL 12','ok']]},
+ {n:'22414',name:'NZM Madgaon Rajdhani',tag:'PREMIUM',from:'06:16',to:'21:45',duration:'15h 29m',days:'Tue, Thu, Sat',fare:2015,types:[['3A','AVL 09','ok'],['2A','AVL 04','ok'],['1A','WL 02','wait'],['3E','RAC 06','rac']]},
+ {n:'19020',name:'Dehradun Express',tag:'DAILY',from:'21:30',to:'18:10',duration:'20h 40m',days:'Daily',fare:780,types:[['3A','WL 18','wait'],['2A','RAC 06','rac'],['SL','AVL 35','ok'],['3E','AVL 20','ok']]},
+ {n:'12904',name:'Golden Temple Mail',tag:'DAILY',from:'07:05',to:'04:20',duration:'21h 15m',days:'Daily',fare:910,types:[['3A','AVL 22','ok'],['2A','WL 08','wait'],['SL','RAC 10','rac'],['3E','AVL 38','ok']]},
+ {n:'22950',name:'Delhi Bandra Superfast',tag:'SUPERFAST',from:'15:20',to:'12:15',duration:'20h 55m',days:'Mon, Tue, Thu, Sat',fare:870,types:[['3A','RAC 03','rac'],['2A','AVL 12','ok'],['SL','WL 31','wait'],['3E','AVL 09','ok']]}
+];let selectedTrain=trains[0],selectedClass='3A',selectedSeat=null;const trainSvg='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 18h14M7 18l-2 3m12-3 2 3M7 15l-2-7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2l-2 7zM5 11h14M9 15h.01M15 15h.01"/></svg>';
+function render(){const box=document.getElementById('trainList');box.innerHTML=trains.map((t,i)=>`<article class="train"><div class="train-top"><span class="rail-logo">${trainSvg}</span><div class="train-name"><b>${t.n} · ${t.name}</b><small>${t.days==="Daily"?"SU · MO · TU · WE · TH · FR · SA":t.days.split(", ").map(d=>d.slice(0,2).toUpperCase()).join(" · ")}</small></div><button class="heart" aria-label="Save ${t.name}" onclick="this.style.color=this.style.color?'':'#e53d50';toast('Route saved to favourites')">♡</button></div><div class="journey"><div class="station"><b>${t.from}</b><small>New Delhi · NDLS</small></div><div class="duration">${t.duration}<div class="line"></div><b>Direct · 1,384 km</b></div><div class="station right"><b>${t.to}</b><small>Mumbai Central · MMCT</small></div></div><div class="availability">${t.types.map(c=>`<div class="avail" onclick="chooseClass(this,'${c[0]}')"><b>${c[0]}</b><span class="${c[2]==='wait'?'wait':c[2]==='rac'?'rac':''}">${c[1]}</span></div>`).join('')}</div><div class="train-foot"><button class="book-btn" onclick="openBooking(${i})">Book tickets&nbsp; →</button></div></article>`).join('')}
+function chooseClass(el,c){document.querySelectorAll('.avail').forEach(x=>x.classList.remove('chosen'));el.classList.add('chosen');selectedClass=c}render();
+document.getElementById('swap').onclick=()=>{let a=document.getElementById('from'),b=document.getElementById('to');[a.value,b.value]=[b.value,a.value]};const journeyDate = document.getElementById('date');
+const today = new Date();
+journeyDate.min = [today.getFullYear(), String(today.getMonth()+1).padStart(2,'0'), String(today.getDate()).padStart(2,'0')].join('-');
+journeyDate.value = journeyDate.min;
+const codes = ['NDLS','NZM','MMCT','CSMT','SBC','MAS','HWH','JP','AGC','PUNE','ADI'];
+const stationCodes = new Map([...document.querySelectorAll('#stations option')].map((option,i)=>[option.value.toLowerCase(),codes[i]]));
+function stationCode(input) {
+  const value=input.value.trim();
+  return stationCodes.get(value.toLowerCase()) || (/^[a-z]{1,5}$/i.test(value) ? value.toUpperCase() : '');
+}
+document.getElementById('search').onclick = () => {
+  const from=stationCode(document.getElementById('from')), to=stationCode(document.getElementById('to'));
+  if (!from || !to || from===to) {toast('Choose two different stations or enter their station codes.');return;}
+  if (!journeyDate.value || !journeyDate.reportValidity()) return;
+  const params=new URLSearchParams({from,to,date:journeyDate.value,cls:document.getElementById('class').value});
+  location.hash='route-search?'+params;
+};
+let relatedBooking=null;
+function attachRelatedBooking(card,result,params,choice){
+  const button=document.createElement('button');
+  button.className='book-btn';
+  button.textContent='Book tickets →';
+  button.onclick=()=>{
+    const number=String(result.number);
+    const preferred=choice||(params.get('cls')||'').match(/\((\w+)\)/)?.[1];
+    const classes=preferred?[preferred]:Array.isArray(result.classes)&&result.classes.length?result.classes:['3A'];
+    const train={n:number,name:result.name,from:result.departure||'—',to:result.arrival||'—',duration:result.duration||'Duration unavailable',
+      fare:result.fares?.[classes[0]]||trains.find(t=>t.n===number)?.fare||1845,types:classes.map(code=>[code,'Demo','ok'])};
+    const key=crypto.randomUUID();
+    relatedBooking={key,train,origin:params.get('from'),destination:params.get('to'),date:params.get('date'),results:location.hash};
+    sessionStorage.setItem('railora-related-'+key,JSON.stringify(relatedBooking));
+    selectedTrain=train;tripDate=relatedBooking.date;selectedClass=classes[0];
+    passengerForm=null;selectedSeat=null;chosenCoach='';groupSeats=[];
+    navTo('Seats '+number);
+  };
+  card.append(button);
+  return button;
+}
+function relatedSearches(from,to,date,cls,demo=false){
+  const section=document.createElement('section');section.className='section-card related-routes';section.innerHTML='<h3>Related routes</h3>';
+  const nearby={NDLS:'NZM',NZM:'NDLS',MMCT:'CSMT',CSMT:'MMCT'};
+  const names={NDLS:'New Delhi',NZM:'Hazrat Nizamuddin',MMCT:'Mumbai Central',CSMT:'Mumbai CSMT',SBC:'Bengaluru',MAS:'Chennai Central'};
+  const routes=[[to,from]];
+  if(nearby[from]&&nearby[from]!==to)routes.push([nearby[from],to]);
+  if(nearby[to]&&nearby[to]!==from)routes.push([from,nearby[to]]);
+  for(const [start,end] of routes){const link=document.createElement('a');link.className='section-btn';link.textContent=(names[start]||start)+' → '+(names[end]||end);link.href='#related-results?'+new URLSearchParams({from:start,to:end,date,cls:cls||'All Classes',source:demo?'demo':'live'});section.append(link)}
+  return section;
+}
+const demoRelatedServices = [
+  {number:'12951',name:'Mumbai Rajdhani Express',from:'MMCT',to:'NDLS',departure:'17:00',arrival:'08:32',duration:'15h 32m',days:[0,1,2,3,4,5,6],classes:['3A','2A','1A']},
+  {number:'12954',name:'August Kranti Rajdhani',from:'NZM',to:'MMCT',departure:'17:15',arrival:'09:45',duration:'16h 30m',days:[0,1,2,3,4,5,6],classes:['3A','2A','1A']}
+];
+function scheduleMatches(params){
+  const weekday=new Date(params.get('date')+'T12:00:00').getDay();
+  const cls=(params.get('cls')||'').match(/\((\w+)\)/)?.[1];
+  const minutes=s=>Number(s.slice(0,2))*60+Number(s.slice(3));
+  const matches=[];
+  for(const [number,t] of Object.entries(directoryTimetables)){
+    let day=0,last=0,start;
+    for(const [station,arr,dep] of t.stops){
+      const code=station.split(' ').at(-1),a=minutes(arr==='Start'?dep:arr);
+      if(a<last)day++;
+      const arrival=day*1440+a;
+      if(start && code===params.get('to') && t.days.includes((weekday-start.day+7)%7) && (!cls||t.classes.includes(cls))){
+        const duration=arrival-start.time;
+        matches.push({number,name:t.name,classes:t.classes,from:params.get('from'),to:code,fromName:start.name,toName:station,departure:start.dep,arrival:arr,duration:Math.floor(duration/60)+'h '+duration%60+'m'});break;
+      }
+      const d=dep==='End'?a:minutes(dep);if(d<a)day++;last=d;
+      if(code===params.get('from') && dep!=='End')start={name:station,dep,time:day*1440+d,day};
+    }
+  }
+  return matches;
+}
+function factGrid(entries){
+  const list=document.createElement('dl');list.className='fact-grid';
+  for(const [label,value] of entries){
+    if(value==null||value==='')continue;
+    const cell=document.createElement('div'),term=document.createElement('dt'),desc=document.createElement('dd');
+    term.textContent=label;desc.textContent=value;cell.append(term,desc);list.append(cell);
+  }
+  return list;
+}
+function coachPrefix(code){return ({'3A':'B','2A':'A','1A':'H','SL':'S','3E':'M','CC':'C','EC':'E'})[code]||code}
+function freeDemoSeats(number,date,label,index){
+  const occupied=new Set([...issuedTickets.values()].filter(t=>String(t.number)===String(number)&&t.date===date)
+    .flatMap(t=>t.passengers.filter(p=>p.coach===label).map(p=>Number(p.seat))));
+  return Array.from({length:24},(_,i)=>i+1).filter(seat=>(seat+index)%6!==3&&!occupied.has(seat));
+}
+function sampleRouteServices(params){
+  const stations=['MAS','SBC','NDLS','MMCT','CSMT','NZM','AGC','JP','PUNE','ADI','HWH','MYS','INDB'];
+  const origin=stations.indexOf(params.get('from')),dest=stations.indexOf(params.get('to'));
+  if(origin<0||dest<0||origin===dest||!/^\d{4}-\d\d-\d\d$/.test(params.get('date')))return [];
+  const requested=(params.get('cls')||'').match(/\((\w+)\)/)?.[1];
+  const fares={SL:540,'3A':1420,'2A':2030,'1A':3370,CC:940,EC:1870,'2S':295,'3E':1310};
+  if(requested && !Object.hasOwn(fares,requested))return [];
+  return [
+    ['Day Express','06:40','22:15','15h 35m',['CC','EC','2S']],
+    ['Evening Superfast','16:25','09:10','16h 45m',['3A','2A','SL','1A']],
+    ['Night Express','21:10','15:40','18h 30m',['SL','3E','3A','2A']]
+  ].map(([name,departure,arrival,duration,classes],i)=>({
+    number:'D'+String(origin*100+dest).padStart(4,'0')+(i+1),name:'TicketXpress '+name,
+    departure,arrival,duration,classes,fares,example:true
+  })).filter(t=>!requested||t.classes.includes(requested));
+}
+function resultCard(train,params){
+  const card=document.createElement('article');card.className='section-card timetable-card';
+  card.dataset.departure=train.departure||'99:99';
+  const heading=document.createElement('details'),summary=document.createElement('summary');
+  const title=document.createElement('h3');title.textContent=train.number+' · '+train.name;summary.append(title);
+  const schedule=directoryTimetables[train.number];
+  const days=schedule?.days.map(day=>['SU','MO','TU','WE','TH','FR','SA'][day]).join(' · ')||(train.example?'Daily · demo timetable':'Unavailable');
+  heading.append(summary,factGrid([['Running days (origin)',days],['Full route',schedule?[schedule.stops[0][0],schedule.stops.at(-1)[0]].join(' → '):train.example?[stationTitle(params.get('from')),stationTitle(params.get('to'))].join(' → '):null]]));
+  const times=document.createElement('div');times.className='route-times';
+  for(const [time,station] of [[train.departure,params.get('from')],[train.duration,null],[train.arrival,params.get('to')]]){
+    const cell=document.createElement('div');cell.append(ticketText('strong',time||'—'));
+    if(station)cell.append(ticketText('small',stationTitle(station)+' ('+station+')'));times.append(cell);
+  }
+  const options=document.createElement('div');options.className='fare-strip';
+  const selected=(params.get('cls')||'').match(/\((\w+)\)/)?.[1];
+  const classes=selected?[selected]:train.classes||[];
+  const fare=trains.find(t=>t.n===String(train.number))?.fare||1845;
+  card.append(heading,times,ticketText('small','Demo fare & availability','fare-caption'),options);
+  for(const code of classes){
+    const count=[0,1].reduce((sum,i)=>sum+freeDemoSeats(train.number,params.get('date'),coachPrefix(code)+(i+1),i).length,0);
+    const button=attachRelatedBooking(options,train,params,code);button.className='fare-choice';button.disabled=!count;
+    const top=document.createElement('span');top.append(ticketText('b',code),ticketText('strong','₹'+(train.fares?.[code]||fare).toLocaleString('en-IN')));
+    button.replaceChildren(top,ticketText('small',count?'Available · '+count:'Sold out'),ticketText('span',count?'Book class →':'Unavailable'));
+    button.setAttribute('aria-label','Book '+code+' on '+train.name+', '+count+' demo seats');
+  }
+  if(!classes.length)options.append(ticketText('p','Class details unavailable'));
+  return card;
+}
+async function showRouteResults(params, related=false) {
+  pageRoot.dataset.view='Route search'; tripDate=params.get('date');
+  sidebar.classList.remove('open');
+  window.scrollTo(0,0);
+  document.getElementById('crumbPage').textContent='Train results';
+  const panel=document.createElement('section');
+  panel.className='section-panel route-results';
+  panel.innerHTML='<button class="section-btn">← Edit search</button><h1></h1><p></p><div role="status">Checking the railway data service…</div><div class="matches"></div>';
+  panel.querySelector('button').onclick=()=>location.assign('./index.html#reservation');
+  panel.querySelector('h1').textContent=params.get('from')+' → '+params.get('to');
+  panel.querySelector('p').textContent=params.get('date')+' · '+(params.get('cls') || 'All Classes');
+  const dates=document.createElement('nav');dates.className='result-dates';dates.setAttribute('aria-label','Journey dates');
+  for(let offset=0;offset<5;offset++){
+    const d=new Date(params.get('date')+'T12:00:00');if(isNaN(d))break;d.setDate(d.getDate()+offset);
+    const day=[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
+    const q=new URLSearchParams(params);q.set('date',day);
+    const link=ticketText('a',d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}));
+    link.href='#'+(related?'related-results?':'route-search?')+q;if(!offset)link.setAttribute('aria-current','date');dates.append(link);
+  }
+  panel.querySelector('p').after(dates);
+  pageRoot.replaceChildren(panel);
+  panel.querySelector('.matches').setAttribute('aria-busy','true');
+  if (!related) panel.append(relatedSearches(params.get('from'),params.get('to'),params.get('date'),params.get('cls')));
+  const status=panel.querySelector('[role=status]');
+  const published=scheduleMatches(params);
+  function renderPublished(){
+    const list=panel.querySelector('.matches');list.replaceChildren();
+    const services=published.length?published:sampleRouteServices(params);
+    status.textContent=published.length?'Published timetable · '+published.length+' matching service(s) · Demo booking':services.length?services.length+' demo trains · Sample timetable':'No services match these search details.';
+    for(const train of services){
+      list.append(resultCard(train,params));
+    }
+  }
+  renderPublished();  try {
+    const base=location.protocol==='file:'?'http://127.0.0.1:4179':location.origin;
+    const response=await fetch(base+'/api/trains?'+params,{headers:{'X-Railora':'search'},signal:AbortSignal.timeout(20000)});
+    if(!response.headers.get('content-type')?.includes('application/json')) throw new Error('TicketXpress’s live search service is unavailable. Try again or use demo booking.');
+    const data=await response.json();
+    if (!response.ok) throw new Error(data.message || 'Live search unavailable.');
+    panel.querySelector('.matches').replaceChildren();
+    const code=(params.get('cls') || '').match(/\((\w+)\)/)?.[1];
+    const matches=data.trains.filter(t=>(!code || t.classes.includes(code)) && (!related || (t.from===params.get('from') && t.to===params.get('to'))));
+    if(!matches.length){renderPublished();return}
+    status.textContent=matches.length ? matches.length+' trains · Retrieved '+new Date().toLocaleTimeString() : 'No matching trains for this search.';
+    for(const t of matches){
+      panel.querySelector('.matches').append(resultCard(t,params));
+    }
+  } catch(error) {
+    renderPublished();
+  } finally { panel.querySelector('.matches').setAttribute('aria-busy','false'); }
+}document.getElementById('sort').onchange=e=>{let x=e.target.value;if(x.includes('earliest'))trains.sort((a,b)=>a.from.localeCompare(b.from));else if(x.includes('shortest'))trains.sort((a,b)=>parseInt(a.duration)-parseInt(b.duration));else if(x.includes('lowest'))trains.sort((a,b)=>a.fare-b.fare);else trains.sort((a,b)=>Number(a.n)-Number(b.n));render()};
+let groupSeats=[];
+let tripDate=new Date().toLocaleDateString('en-CA');
+let walletBalance=Number(sessionStorage.getItem('railora-wallet') ?? 500);
+let chosenCoach = '';
+let availableTicketSeats = [];
+let passengerForm;
+function openBooking(index) { relatedBooking=null;groupSeats=[];
+  passengerForm = null;
+  selectedTrain = trains[index];
+  selectedSeat = null;
+  chosenCoach = '';
+  navTo('Seats ' + selectedTrain.n);
+}
+
+function showSeatPage(train) {
+  if (selectedTrain !== train) { passengerForm = null;
+    selectedSeat = null;
+    chosenCoach = '';
+  }
+  selectedTrain = train;
+  const coaches = train.types.filter(type => type[1] !== '—').flatMap(([code]) => {
+    const prefix=coachPrefix(code);
+    return [1,2].map(number => ({code, label:prefix + number}));
+  });
+  const allocations = new Map(coaches.map(({label}, index) => {
+    const free=freeDemoSeats(train.n,tripDate,label,index).slice(0,6).map(seat=>({coach:label,seat}));
+    return [label, free];
+  }));
+  const usable=coaches.filter(c=>allocations.get(c.label).length);
+  chosenCoach=(usable.find(c=>c.label===chosenCoach)||usable.find(c=>c.code===selectedClass)||usable[0])?.label || '';
+  if(!chosenCoach){toast('No demo places remain on this train.');return;}
+  availableTicketSeats=allocations.get(chosenCoach);
+  selectedSeat=availableTicketSeats[0].seat;groupSeats=[selectedSeat];
+  navTo('Passengers '+train.n);
+}function showPassengerPage() {
+  if (!passengerForm) {
+    passengerForm = document.createElement('form');
+    passengerForm.className = 'section-card passenger-form';
+    passengerForm.innerHTML = '<h1>Passenger details</h1><div id="trainSummary"></div><fieldset><legend>Boarding point</legend><select id="boarding" aria-label="Boarding point"><option>New Delhi</option><option>Kota Junction</option></select></fieldset><div id="passengerRows"></div><button class="section-btn" type="button" id="addPassenger">+ Add another passenger</button><fieldset><legend>Booking contact</legend><div class="passengers"><label>Mobile number<input required type="tel" autocomplete="tel-national" inputmode="numeric" maxlength="10" pattern="[6-9][0-9]{9}" placeholder="10-digit mobile number"></label><label>Email address<input required type="email" autocomplete="email" placeholder="you@example.com"></label></div></fieldset><button class="primary">Continue to payment →</button>';
+    const origin=relatedBooking?.origin||'NDLS', destination=relatedBooking?.destination||'MMCT';
+    passengerForm.querySelector('#trainSummary').replaceChildren(factGrid([
+      ['Train',selectedTrain.n+' · '+selectedTrain.name],['Journey date',tripDate],
+      ['From',stationTitle(origin)+' · '+selectedTrain.from],['To',stationTitle(destination)+' · '+selectedTrain.to]
+    ]));
+    const boarding=passengerForm.querySelector('#boarding');
+    const stops=directoryTimetables[selectedTrain.n]?.stops||[];
+    const codeOf=stop=>stop[0].split(' ').at(-1);
+    const first=stops.findIndex(stop=>codeOf(stop)===origin),last=stops.findIndex(stop=>codeOf(stop)===destination);
+    boarding.replaceChildren(new Option(stationTitle(origin)+' ('+origin+')',stationTitle(origin)));
+    if(first>=0 && last>first){
+      boarding.replaceChildren();
+      for(const stop of stops.slice(first,last)){
+        const code=codeOf(stop),known=stationTitle(code);
+        const name=known===code?stop[0].slice(0,-code.length).trim():known;
+        const option=new Option(name+' ('+code+') · '+stop[2],name);
+        option.dataset.departure=stop[2];boarding.add(option);
+      }
+    }
+    const rows = passengerForm.querySelector('#passengerRows');
+    function numberPassengers() { passengerForm.querySelector("#addPassenger").disabled=rows.children.length>=Math.min(6,availableTicketSeats.length);
+      Array.from(rows.children).forEach((row, index) => {
+        row.querySelector('legend').textContent = 'Passenger ' + (index + 1);
+        row.querySelector('button').hidden = index === 0;
+      });
+    }
+    function addPassenger(focus) {
+      if (rows.children.length >= availableTicketSeats.length) { toast('All available seats in this class are assigned.'); return; }
+      const row = document.createElement('fieldset');
+      row.innerHTML = '<legend></legend><div class="passengers"><label>Full name<input required maxlength="100" placeholder="Name as on ID"></label><label>Age<input required type="number" min="1" max="120" step="1"></label><label>Gender<select required><option value="">Select gender</option><option>Female</option><option>Male</option><option>Other</option></select></label></div><button type="button" class="section-btn red">Remove passenger</button>';
+      const previous=[...issuedTickets.values()].flatMap(t=>t.passengers||[]);
+      if(previous.length){
+        const saved=document.createElement('select');saved.setAttribute('aria-label','Select saved passenger');
+        saved.add(new Option('Enter new passenger',''));previous.forEach((p,i)=>saved.add(new Option(p.name,i)));
+        saved.onchange=()=>{const p=previous[saved.value];if(p){row.querySelector('input').value=p.name;row.querySelector('[type=number]').value=p.age;row.querySelector('.passengers select').value=p.gender;}};
+        const source=document.createElement('label');source.className='saved-passenger';source.append('Passenger list',saved);row.querySelector('legend').after(source);
+      }
+      const nameInput = row.querySelector('input');
+      nameInput.pattern = '.*\\S.*';
+      row.querySelector('button').onclick = () => { row.remove(); numberPassengers(); };
+      rows.append(row);
+      numberPassengers();
+      if (focus) nameInput.focus();
+    }
+    passengerForm.querySelector('#addPassenger').onclick = () => addPassenger(true);
+
+    passengerForm.onsubmit = event => {
+      event.preventDefault();
+      navTo('Payment ' + selectedTrain.n);
+    };
+    for(const seat of groupSeats)addPassenger(false);
+  }
+  pageRoot.replaceChildren(passengerForm);
+}
+function showPaymentPage(order = null) {
+  const count = order ? order.qty : passengerForm.querySelector('#passengerRows').children.length;
+  const base=count*(order ? (order.mode==='platform'?10:50) : selectedTrain.fare), tax=order?0:Math.round(base*2.5)/100;
+  const total=Number((base+2*tax).toFixed(2)),amount='₹'+total.toLocaleString('en-IN',{minimumFractionDigits:2});
+  const payment = document.createElement('form');
+  payment.className = 'section-card passenger-form';
+  payment.innerHTML = '<h1>Payment</h1><fieldset><legend>Payment method</legend><div class="pay-options"></div></fieldset><p class="settings-row"><strong>Total amount</strong><strong></strong></p><div class="modal-actions"><button type="button" class="secondary">← Passenger details</button><button type="submit" class="primary"></button></div>';
+  for (const method of ['UPI', 'Credit / debit card', 'Net banking', 'Wallet']) {
+    const label = document.createElement('label');
+    label.className = 'pay-option';
+    const radio = document.createElement('input');
+    radio.type = 'radio';
+    radio.name = 'paymentMethod';
+    radio.value = method;
+    radio.required=true;radio.checked=false;
+    label.append(radio, method);
+    payment.querySelector('.pay-options').append(label);
+  }
+  const detail=document.createElement('fieldset');
+  detail.className='method-detail';
+  const money=n=>'₹'+n.toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
+  const invoice=document.createElement('section');invoice.className='fare-invoice';
+  const title=document.createElement('h2');title.textContent='Fare invoice';
+  const items=[['Fare · '+money(base/count)+' × '+count,money(base)]];
+  if(!order)items.push(['CGST · 2.5%',money(tax)],['SGST · 2.5%',money(tax)],['Total GST',money(2*tax)]);
+  invoice.append(title,factGrid(items));payment.querySelector('.settings-row').before(invoice);
+  function methodDetails(){
+    const active=payment.querySelector('[name=paymentMethod]:checked');
+    active.closest('label').after(detail);detail.replaceChildren();
+    const method=active.value;
+    const options={'UPI':['Google Pay','PhonePe','BHIM','Paytm'],'Credit / debit card':['Visa credit','Visa debit','Mastercard credit','Mastercard debit','RuPay credit','RuPay debit'],'Net banking':['State Bank of India','HDFC Bank','ICICI Bank']};
+    const legend=document.createElement('legend');legend.textContent=({'UPI':'Choose a UPI app','Credit / debit card':'Choose a card type','Net banking':'Choose your bank','Wallet':'TicketXpress wallet'})[method];detail.append(legend);
+    if(method==='Wallet'){
+      const balance=document.createElement('p');balance.textContent='Demo balance · '+money(walletBalance);
+      const top=document.createElement('button');top.type='button';top.className='section-btn';top.textContent='Top up ₹500';
+      top.onclick=()=>{walletBalance+=500;sessionStorage.setItem('railora-wallet',walletBalance);methodDetails()};detail.append(balance,top);
+    }else{
+      const grid=document.createElement('div');grid.className='choice-grid';detail.append(grid);
+      for(const [index,provider] of options[method].entries()){
+        const label=document.createElement('label'),input=document.createElement('input');
+        input.type='radio';input.name='provider';input.value=provider;input.checked=index===0;label.append(input,provider);grid.append(label);
+      }
+      if(method==='Net banking'){const note=document.createElement('small');note.textContent='Demo savings account · ending 4021';detail.append(note)}
+    }
+  }
+  payment.querySelector('.pay-options').onchange=e=>{if(e.target.name==='paymentMethod')methodDetails()};
+  payment.querySelector('.settings-row strong:last-child').textContent = amount;
+  payment.querySelector('.primary').textContent = 'Pay ' + amount;
+  if(!order && relatedBooking){const summary=document.createElement('p');summary.textContent=selectedTrain.n+' · '+selectedTrain.name+' · '+relatedBooking.origin+' → '+relatedBooking.destination+' · '+relatedBooking.date;payment.querySelector('h1').after(summary);}
+  if(order){
+    const summary=document.createElement('p');summary.textContent=order.title+' · '+order.route+' · '+order.date+' · '+count+' ticket(s)';
+    payment.querySelector('h1').after(summary);
+    payment.classList.add('general-payment');
+    payment.querySelector('.secondary').textContent='← Ticket details';
+  }
+  payment.querySelector('.secondary').onclick = () => {
+    if(order?.mode==='unreserved')location.hash=location.hash.replace('ticket-payment?','ticket-review?');else if(order) location.href='./index.html#'+order.mode; else navTo('Passengers ' + selectedTrain.n);
+  };
+  payment.onsubmit = async event => {
+    event.preventDefault();
+    if ((!order && (!passengerForm || !selectedSeat)) || payment.dataset.busy) return;
+    const wallet=payment.elements.paymentMethod.value==='Wallet';
+    if(wallet && walletBalance<total){toast('Top up your demo wallet to continue.');return}
+    payment.dataset.busy='true';payment.inert=true;
+    const progress=document.createElement('p');progress.className='pay-progress';progress.setAttribute('role','status');progress.textContent='Processing demo payment…';payment.after(progress);
+    await new Promise(resolve=>setTimeout(resolve,950));
+    if(!payment.isConnected){progress.remove();return}
+    progress.remove();
+    if(wallet){walletBalance=Number((walletBalance-total).toFixed(2));sessionStorage.setItem('railora-wallet',walletBalance)}
+    const rows = order ? [] : [...passengerForm.querySelectorAll('#passengerRows fieldset')];
+    const passengers = rows.map((row, index) => ({
+      name: row.querySelector('input').value.trim(),
+      age: row.querySelector('input[type=number]').value,
+      gender: row.querySelector('.passengers select').value,
+      ...availableTicketSeats[index]
+    }));
+    let pnr;
+    do {
+      pnr = String(1000000000 + Math.floor(Math.random() * 9000000000));
+    } while (issuedTickets.has(pnr) || ['4628173051','8173054629'].includes(pnr));
+    const ticket = order ? {...order,pnr,passengers:[],amount} : {pnr, train:selectedTrain.name, number:selectedTrain.n, origin:relatedBooking?.origin||'NDLS',destination:relatedBooking?.destination||'MMCT',date:tripDate, boarding:passengerForm.querySelector("#boarding").value, boardingTime:passengerForm.querySelector("#boarding").selectedOptions[0]?.dataset.departure, departure:selectedTrain.from, arrival:selectedTrain.to, duration:selectedTrain.duration, passengers, amount};
+    Object.assign(ticket,{
+      bookedAt:new Date().toISOString(),paymentMethod:payment.elements.paymentMethod.value,
+      paymentProvider:payment.elements.provider?.value,baseFare:base,taxEach:tax,
+      travelClass:order ? (order.mode==='unreserved'?'Second class':null) : selectedClass
+    });
+    issuedTickets.set(pnr, ticket); updateBookingCount();
+    try { sessionStorage.setItem('safar-issued-tickets', JSON.stringify([...issuedTickets])); } catch {}
+    pageRoutes.set('Ticket ' + pnr, 'ticket-' + pnr);
+    passengerForm = null;
+    selectedSeat = null;
+    navTo('Ticket ' + pnr);
+  };
+  pageRoot.replaceChildren(payment);
+}
+function openLogin(){document.getElementById('login').classList.add('show')}document.getElementById('sendOtp').onclick=()=>{let p=document.getElementById('phone').value;if(!/^[6-9]\d{9}$/.test(p)){document.getElementById('loginMsg').textContent='Enter a valid 10-digit mobile number.';return}document.getElementById('loginMsg').style.color='var(--green)';document.getElementById('loginMsg').textContent='Demo mode: OTP sent successfully.';toast('OTP sent to +91 '+p)};
+const pageRoot=document.getElementById('pageRoot'),exploreNodes=Array.from(pageRoot.childNodes);
+const pageRoutes = new Map(Array.from(document.querySelectorAll('.nav [data-tab]'), button => [
+  button.dataset.tab, button.dataset.tab.toLowerCase().replace(/[^a-z]+/g, '-')
+]));
+
+pageRoutes.set('Train results', 'train-results');
+trains.forEach(train => pageRoutes.set('Seats ' + train.n, 'seats-' + train.n));
+trains.forEach(train => pageRoutes.set('Passengers ' + train.n, 'passengers-' + train.n));
+trains.forEach(train => pageRoutes.set('Payment ' + train.n, 'payment-' + train.n));
+let issuedTickets = new Map();
+try { issuedTickets = new Map(JSON.parse(sessionStorage.getItem('safar-issued-tickets') || '[]')); } catch {}
+for (const pnr of issuedTickets.keys()) pageRoutes.set('Ticket ' + pnr, 'ticket-' + pnr);
+
+const confirmedExample = {
+  pnr: '4628173051', train: 'Rajdhani Express', number: '12951',
+  passengers: [{name: 'Aarav Kumar', age: 32, gender: 'Male', coach: 'B4', seat: 32}]
+};
+pageRoutes.set('Ticket ' + confirmedExample.pnr, 'ticket-' + confirmedExample.pnr);
+
+function updateBookingCount() {
+  document.querySelector('.nav .count').textContent = issuedTickets.size;
+}
+updateBookingCount();
+
+function stationTitle(code){return ({MAS:'MGR Chennai Central',SBC:'KSR Bengaluru',NDLS:'New Delhi',MMCT:'Mumbai Central',MYS:'Mysuru',HWH:'Howrah Junction',PUNE:'Pune Junction',ADI:'Ahmedabad Junction',INDB:'Indore Junction',JP:'Jaipur Junction',AGC:'Agra Cantt',NZM:'Hazrat Nizamuddin',CSMT:'Mumbai CSMT'})[code]||code}
+function showMyBookings() {
+  const section = document.createElement('section');
+  section.className = 'section-panel';
+  section.innerHTML = '<div class="section-heading"><h1>My bookings</h1></div>';
+  if (!issuedTickets.size) {
+    const empty = document.createElement('div');
+    empty.className = 'section-card';
+    empty.innerHTML = '<h3>No tickets booked yet</h3><p>Your confirmed tickets will appear here after checkout.</p><button class="section-btn">Explore trains →</button>';
+    empty.querySelector('button').onclick = () => navTo('Explore');
+    section.append(empty);
+  }
+  const groups=new Map();
+  for (const ticket of [...issuedTickets.values()].reverse()) {
+    const card = document.createElement('article');
+    card.className = 'section-card booking-item';
+    card.innerHTML = '<div><h3></h3><p></p><small></small></div><button class="section-btn">View ticket →</button>';
+    card.querySelector('h3').textContent = ticket.mode ? ticket.title+' · '+ticket.route : ticket.train + ' · ' + ticket.number;
+    card.querySelector('p').textContent = ticket.mode?'Confirmed · '+ticket.date:'Confirmed · PNR '+ticket.pnr;
+    card.querySelector('small').textContent = ticket.mode ? ticket.qty+' ticket(s) · '+ticket.amount : ticket.passengers.length + (ticket.passengers.length === 1 ? ' passenger' : ' passengers') + ' · ' + ticket.amount;
+    card.querySelector('button').onclick = () => navTo('Ticket ' + ticket.pnr);
+    const type=ticket.mode==='unreserved'?'Unreserved':ticket.mode==='platform'?'Platform':'Reservations';
+    if(!groups.has(type)){const group=document.createElement('section');const title=document.createElement('h2');title.textContent=type;group.append(title);groups.set(type,group);section.append(group)}
+    groups.get(type).append(card);
+  }
+  pageRoot.replaceChildren(section);
+}
+
+function showConfirmedTicket(ticket) {
+  const card = document.createElement('article');
+  card.className = 'section-card passenger-form confirmed-ticket';
+  renderTicketDocument(card,ticket);
+  const actions=document.createElement('div');actions.className='section-actions ticket-actions';
+  const pdf=document.createElement('button');pdf.className='section-btn';pdf.textContent='Print / Save PDF';pdf.onclick=()=>window.print();actions.append(pdf);
+  const summary=card.innerText||card.textContent;
+  for(const [title,url] of [['Gmail','https://mail.google.com/mail/?view=cm&fs=1&su=TicketXpress%20ticket&body='],['WhatsApp','https://wa.me/?text=']]){
+    const link=document.createElement('a');link.className='section-btn';link.textContent=title;link.href=url+encodeURIComponent(summary);link.target='_blank';link.rel='noopener noreferrer';actions.append(link)
+  }
+  if(ticket.mode==='unreserved')addTimedPreview(actions,ticket);
+  card.append(actions);
+  pageRoot.replaceChildren(card);
+}
+
+const trackingRecords = {
+  '12951': ['Near Ratlam Junction', 'Kota Junction', 'New Delhi'],
+  '12952': ['Near Kota Junction', 'Ratlam Junction', 'Vadodara Junction', 'Mumbai Central'],
+  '12954': ['At Vadodara Junction', 'Surat', 'Borivali', 'Mumbai Central'],
+  '12910': ['Near Ratlam Junction', 'Vadodara Junction', 'Surat', 'Bandra Terminus'],
+  '12926': ['At Surat', 'Valsad', 'Borivali', 'Bandra Terminus'],
+  '22414': ['Near Kota Junction', 'Vadodara Junction', 'Surat', 'Vasai Road'],
+  '19020': ['Near Mathura Junction', 'Bharatpur Junction', 'Bayana Junction'],
+  '12904': ['At Ratlam Junction', 'Dahod', 'Vadodara Junction'],
+  '22950': ['Near Vadodara Junction', 'Surat', 'Borivali', 'Bandra Terminus']
+};
+for (const number of Object.keys(trackingRecords)) pageRoutes.set('Tracking ' + number, 'tracking-' + number);
+
+function showTrainLocation(number) {
+  const trainName = trains.find(train => train.n === number)?.name || 'Mumbai Rajdhani Express';
+  const [location, ...stops] = trackingRecords[number];
+  const panel = document.createElement('section');
+  panel.className = 'section-panel';
+  panel.innerHTML = '<div class="section-heading"><div class="eyebrow">Simulated tracking</div><h1></h1></div><article class="section-card"><h3>Current location</h3><p></p></article><article class="section-card"><h3>Upcoming stops</h3><ol></ol></article>';
+  panel.querySelector('h1').textContent = number + ' · ' + trainName;
+  panel.querySelector('p').textContent = location;
+  for (const station of stops) {
+    const stop = document.createElement('li');
+    stop.textContent = station;
+    stop.style.padding = '6px 0';
+    panel.querySelector('ol').append(stop);
+  }
+  pageRoot.replaceChildren(panel);
+}
+
+pageRoutes.set('Profile','profile');
+let traveller = {};
+try { traveller = JSON.parse(localStorage.getItem('railora-profile')) || {}; } catch {}
+function updateProfileBadge() {
+  const name = traveller.name || 'Traveller';
+  document.getElementById('profileName').textContent = name;
+  document.querySelector('.profile .avatar').textContent = name.split(/\s+/).slice(0,2).map(part => part[0]).join('').toUpperCase();
+  document.querySelector('.userlabel').textContent = 'Sign in';
+}
+updateProfileBadge();
+function showProfile() {
+  const form = document.createElement('form');
+  form.className = 'section-card passenger-form';
+  form.innerHTML = '<h1>Traveller profile</h1><div class="passengers"><label>Full name<input name="fullName" required maxlength="70" autocomplete="name"></label><label>Email address<input name="email" type="email" autocomplete="email"></label></div><div class="modal-actions"><button class="primary">Save profile</button></div><p role="status"></p>';
+  const photo=document.createElement('label');photo.textContent='Profile photo';
+  const picker=document.createElement('input');picker.type='file';picker.accept='image/*';photo.append(picker);form.querySelector('.passengers').append(photo);
+  picker.onchange=async()=>{
+    try{
+      const bitmap=await createImageBitmap(picker.files[0]),canvas=document.createElement('canvas');canvas.width=canvas.height=128;
+      const side=Math.min(bitmap.width,bitmap.height);canvas.getContext('2d').drawImage(bitmap,(bitmap.width-side)/2,(bitmap.height-side)/2,side,side,0,0,128,128);bitmap.close();
+      localStorage.setItem('railora-photo',canvas.toDataURL('image/jpeg',0.8));form.querySelector('[role=status]').textContent='Profile photo saved.';
+    }catch{form.querySelector('[role=status]').textContent='Choose a readable image to update your photo.'}
+  };
+  const fullName = form.elements.fullName;
+  fullName.value = traveller.name || '';
+  form.elements.email.value = traveller.email || '';
+  form.onsubmit = event => {
+    event.preventDefault();
+    if (!fullName.value.trim()) {fullName.setCustomValidity('Enter your name.');fullName.reportValidity();return;}
+    traveller = {name:fullName.value.trim(),email:form.elements.email.value.trim()};
+    let message = 'Profile saved on this device.';
+    try { localStorage.setItem('railora-profile',JSON.stringify(traveller)); } catch {message='Profile updated for this visit.';}
+    updateProfileBadge();
+    form.querySelector('[role=status]').textContent = message;
+  };
+  fullName.oninput = () => fullName.setCustomValidity('');
+  pageRoot.replaceChildren(form);
+}
+function showDirectoryTrain(number){
+  const service=directoryTimetables[number];
+  if(!service){navTo('Explore');return;}
+  const stops=service.stops,start=stops[0],end=stops.at(-1);
+  const code=row=>row[0].split(' ').at(-1);
+  const panel=document.createElement('section');
+  panel.className='section-panel service-detail';
+  panel.innerHTML='<a class="section-btn" href="./index.html#book">← Train directory</a><div class="section-heading"><h1></h1><p></p></div><section class="section-card"><strong></strong><form><label>Departure date <input type="date" required></label></form><p role="status"></p></section><section class="section-card"><h2>Scheduled stops</h2><table><caption>Scheduled local times · India</caption><thead><tr><th>Day</th><th>Station</th><th>Arrives</th><th>Departs</th></tr></thead><tbody></tbody></table><a class="section-btn" target="_blank" rel="noopener">Timetable source ↗</a></section>';
+  panel.querySelector('h1').textContent=number+' · '+service.name;
+  panel.querySelector('.section-heading p').textContent=start[0]+' → '+end[0];
+  panel.querySelector('strong').textContent='Runs '+(service.days.length===7?'daily':service.days.map(d=>['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][d]).join(', '));
+  panel.querySelector('[target]').href=service.source;
+  const minutes=time=>Number(time.slice(0,2))*60+Number(time.slice(3));
+  let dayIndex=1,previous=0;
+  for(const [station,arr,dep] of stops){
+    const arrival=arr==='Start'?dep:arr;
+    if(minutes(arrival)<previous)dayIndex++;
+    const row=panel.querySelector('tbody').insertRow();
+    [dayIndex,station,arr==='Start'?'—':arr,dep==='End'?'—':dep].forEach(v=>row.insertCell().textContent=v);
+    if(dep!=='End' && minutes(dep)<minutes(arrival))dayIndex++;
+    previous=minutes(dep==='End'?arr:dep);
+  }
+  const elapsed=(dayIndex-1)*1440+minutes(end[1])-minutes(start[2]);
+  const date=panel.querySelector('input'),form=panel.querySelector('form');
+  const today=new Date(new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date())+'T12:00:00');
+  const iso=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
+  date.min=iso(today);
+  while(!service.days.includes(today.getDay()))today.setDate(today.getDate()+1);
+  date.value=iso(today);
+  const params=new URLSearchParams({from:code(start),to:code(end),date:date.value});
+  attachRelatedBooking(form,{number,name:service.name,departure:start[2],arrival:end[1],duration:Math.floor(elapsed/60)+'h '+elapsed%60+'m',classes:service.classes},params);
+  const book=form.querySelector('button'),begin=book.onclick;
+  book.onclick=null;book.type='submit';book.className='primary';book.textContent='Book this train';
+  function validate(){
+    const runs=service.days.includes(new Date(date.value+'T12:00:00').getDay());
+    const message=date.value&&!runs?'This train does not run on that day. Choose a listed running day.':'';
+    date.setCustomValidity(message);panel.querySelector('[role=status]').textContent=message;
+  }
+  date.oninput=validate;
+  form.onsubmit=event=>{event.preventDefault();validate();if(!form.reportValidity())return;params.set('date',date.value);begin();};
+  pageRoot.dataset.view='Train details';document.getElementById('crumbPage').textContent='Train details';
+  pageRoot.replaceChildren(panel);window.scrollTo(0,0);
+}
+function showCurrentPage() {
+  const slug = location.hash.slice(1);
+  if(['account','transactions','more','upcoming','sign-in','register'].includes(slug)){showRailoraHub(slug);return}
+  if(/^preview-\d{10}$/.test(slug)){
+    const ticket=issuedTickets.get(slug.slice(8));
+    if(ticket?.mode==='unreserved')return showTimedPreview(ticket);
+    location.replace('#my-bookings');return;
+  }
+  if(/^service-\d{5}$/.test(slug))return showDirectoryTrain(slug.slice(8));
+  const route=/^related-booking\/([a-f0-9-]{36})\/(Seats|Passengers|Payment)$/.exec(slug);
+  if(route){
+    const [,key,stage]=route;
+    if(relatedBooking?.key!==key){
+      const saved=sessionStorage.getItem('railora-related-'+key);
+      if(!saved){navTo('Explore');return}
+      relatedBooking=JSON.parse(saved);selectedTrain=relatedBooking.train;selectedSeat=null;passengerForm=null;groupSeats=[];chosenCoach='';
+    }
+    tripDate=relatedBooking.date;
+    navTo(stage+' '+relatedBooking.train.n,false);return;
+  }
+  if(slug.startsWith('ticket-review?') || slug.startsWith('ticket-payment?')){
+    const query=new URLSearchParams(slug.slice(slug.indexOf('?')+1));
+    const mode=query.get('mode'), from=query.get('from'), to=query.get('to'), date=query.get('date'), qty=Number(query.get('qty')), id=query.get('order');
+    const stationCodes=['MAS','SBC','NDLS','MMCT','CSMT','NZM','AGC','JP','PUNE','ADI','HWH','MYS','INDB'];
+    if(!['unreserved','platform'].includes(mode)||!stationCodes.includes(from)||(mode==='unreserved'&&(!stationCodes.includes(to)||to===from))||!Number.isInteger(qty)||qty<1||qty>6||!/^\d{4}-\d\d-\d\d$/.test(date)||!/^[-a-f0-9]{36}$/i.test(id)){
+      location.replace('./index.html#book');return;
+    }
+    const existing=[...issuedTickets.values()].find(ticket=>ticket.orderId===id);
+    if(existing){navTo('Ticket '+existing.pnr);return}
+    if(slug.startsWith('ticket-review?')){
+      const review=document.createElement('form');review.className='section-card journey-review';
+      review.innerHTML='<h1>Unreserved journey</h1><fieldset class="fare-categories"><legend>Train category</legend><div class="choice-grid"></div></fieldset><fieldset><legend>Passengers</legend><button type="button" aria-label="Remove passenger">−</button> <output></output> <button type="button" aria-label="Add passenger">+</button></fieldset><button class="primary">Continue to payment →</button>';
+      review.querySelector('h1').after(factGrid([['From',stationTitle(from)],['To',stationTitle(to)],['Journey date',date]]));
+      const categories=['Ordinary','Express','Superfast','Amrit Bharat','Antyodaya'];
+      const selected=categories.includes(query.get('category'))?query.get('category'):'Ordinary';
+      for(const category of categories){
+        const label=document.createElement('label'),radio=document.createElement('input');
+        radio.type='radio';radio.name='category';radio.value=category;radio.checked=category===selected;
+        label.append(radio,category);review.querySelector('.choice-grid').append(label);
+      }
+      let passengers=qty;const [minus,plus]=review.querySelectorAll('fieldset button');
+      function update(){review.querySelector('output').textContent=passengers;minus.disabled=passengers===1;plus.disabled=passengers===6}
+      minus.onclick=()=>{passengers--;update()};plus.onclick=()=>{passengers++;update()};update();
+      review.onsubmit=e=>{e.preventDefault();query.set('qty',passengers);query.set('category',review.elements.category.value);location.hash='ticket-payment?'+query};
+      pageRoot.replaceChildren(review);document.getElementById('crumbPage').textContent='Journey review';window.scrollTo(0,0);return;
+    }
+    pageRoot.dataset.view='Ticket payment';
+    document.getElementById('crumbPage').textContent='Payment';
+    showPaymentPage({mode,origin:from,destination:mode==='platform'?'':to,category:query.get('category')||'',orderId:id,date,qty,title:mode==='platform'?'Platform ticket':'Unreserved ticket',route:mode==='platform'?stationTitle(from):stationTitle(from)+' → '+stationTitle(to)});
+    return;
+  }
+  if(slug.startsWith('related-results?')) return showRouteResults(new URLSearchParams(slug.slice('related-results?'.length)),true);
+  if(slug.startsWith('route-search?')) return showRouteResults(new URLSearchParams(slug.split('?')[1]));
+  const entry = [...pageRoutes].find(([, route]) => route === slug);
+  navTo(entry ? entry[0] : 'Explore', false);
+}
+
+function navTo(name, updateAddress = true) {
+  if (name==='Explore' && updateAddress) {location.assign(location.protocol==='file:'?'./index.html':'/'); return;}
+  pageRoot.dataset.view = name;
+  const stage=name.split(' ')[0];
+  const relatedStage=relatedBooking && ['Seats','Passengers','Payment'].includes(stage) && name===stage+' '+relatedBooking.train.n;
+  const hash=relatedStage?'#related-booking/'+relatedBooking.key+'/'+stage:'#'+pageRoutes.get(name);
+  if (updateAddress && location.hash !== hash) location.hash = hash;
+  document.querySelectorAll('.overlay.show').forEach(dialog => dialog.classList.remove('show'));
+  sidebar.classList.remove('open');window.scrollTo(0,0);document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===(name==='Train results'?'Explore':name)));document.getElementById('crumbPage').textContent=name==='Explore'?'Train search':name;if (name==='Profile') {showProfile();return;} if (name.startsWith('Tracking ')) {
+  document.getElementById('crumbPage').textContent = 'Live tracking';
+  document.querySelector('[data-tab="Live tracking"]').classList.add('active');
+  showTrainLocation(name.slice('Tracking '.length));
+  return;
+}
+if (name.startsWith('Ticket ')) { document.getElementById('crumbPage').textContent = 'Confirmed ticket'; showConfirmedTicket(issuedTickets.get(name.slice(7)) || confirmedExample); return; }
+if (name.startsWith('Payment ')) {
+  const number = name.slice('Payment '.length);
+  if (!selectedSeat || selectedTrain.n !== number) return navTo('Seats ' + number);
+  if (!passengerForm || !passengerForm.checkValidity()) return navTo('Passengers ' + number);
+  document.getElementById('crumbPage').textContent = 'Payment';
+  showPaymentPage();
+  return;
+}
+if (name.startsWith('Passengers ')) {
+  const trainNumber = name.slice('Passengers '.length);
+  if (!selectedSeat || selectedTrain.n !== trainNumber) {
+    navTo('Seats ' + trainNumber);
+    return;
+  }
+  document.getElementById('crumbPage').textContent = 'Passenger details';
+  showPassengerPage();
+  return;
+}
+if(name.startsWith('Seats ')){document.getElementById('crumbPage').textContent='Coach compositions';showSeatPage(relatedStage?relatedBooking.train:trains.find(train => 'Seats '+train.n===name));return}
+if(name==='Explore' || name==='Train results'){
+  pageRoot.replaceChildren(...exploreNodes);
+  const resultsOpen = name==='Train results';
+  
+  pageRoot.querySelector('.search-card').hidden = resultsOpen;
+  pageRoot.querySelector('.travel-tools').hidden = resultsOpen;
+  pageRoot.querySelector('.grid-main').hidden = !resultsOpen;
+  if(resultsOpen){const list=pageRoot.querySelector('#trainList');list.parentNode.querySelector('.related-routes')?.remove();list.before(relatedSearches('NDLS','MMCT',tripDate,'All Classes',true));}
+  pageRoot.querySelector('.footer-note').hidden = !resultsOpen;
+  return;
+}const head=(title,sub)=>`<div class="section-heading"><h1>${title}</h1><p>${sub}</p></div>`;let html='';
+if(name==='My bookings'){showMyBookings();return}
+else if(name==='Live tracking') html = head('Live tracking','Enter a train number to see its simulated location and upcoming stops.') +
+  '<section class="section-card"><form onsubmit="event.preventDefault(); trackAnother()"><label for="trackInput">Train number</label><div class="section-form" style="margin-top:8px"><input id="trackInput" inputmode="numeric" maxlength="5" placeholder="e.g. 12952"><button class="primary">Track train</button></div><p id="trackingMessage" role="status"></p></form></section>';else if(name==='PNR status')html=head('Check your PNR status','See current reservation status, coach and berth details.')+`<div class="section-card"><h3>Enter your 10-digit PNR number</h3><p>Find the PNR on your booking confirmation or ticket.</p><form class="section-form" onsubmit="event.preventDefault(); checkPnr()"><input id="pnrInput" inputmode="numeric" maxlength="10" placeholder="e.g. 4628173051" aria-label="10 digit PNR"><button class="primary" type="submit">Check status</button></form><div role="status" id="pnrResult"></div></div><div class="section-card"><h3>Recently checked</h3><p>PNR 4628173051 · <span style="color:var(--green);font-weight:700">CNF · B4, 32</span></p><p>PNR 8173054629 · <span style="color:#c68727;font-weight:700">RAC 12</span></p></div>`;
+else if(name==='Saved routes')html=head('Your saved routes','Keep your frequent journeys handy and check availability faster.')+`<article class="section-card booking-item"><div><h3>New Delhi <span style="color:var(--violet)">→</span> Mumbai Central</h3><p>Last searched · All classes · 8 trains usually available</p></div><button class="section-btn" onclick="openSavedRoute('New Delhi','Mumbai Central')">Search this route →</button></article><article class="section-card booking-item"><div><h3>New Delhi <span style="color:var(--violet)">→</span> Jaipur</h3><p>Saved journey · Rajdhani and Shatabdi services</p></div><button class="section-btn" onclick="openSavedRoute('New Delhi','Jaipur Junction')">Search this route →</button></article><div class="section-card"><h3>Add a route</h3><p>Save another route by searching for trains from Explore.</p><button class="section-btn" onclick="navTo('Explore')">Explore trains →</button></div>`;
+else if(name==='Settings')html=head('Settings','Manage your account, alerts and booking preferences.')+`<div class="section-card setting-card">${[['Journey reminders','Get alerts before departure and boarding'],['Fare drop alerts','Know when fares change for saved routes'],['WhatsApp updates','Receive booking updates on WhatsApp']].map((x,i)=>`<div class="settings-row"><span><b>${x[0]}</b><small style="display:block;color:var(--muted);margin-top:4px">${x[1]}</small></span><button class="switch ${i<2?'on':''}" aria-label="Toggle ${x[0]}"></button></div>`).join('')}<div class="settings-row"><span><b>Language</b><small style="display:block;color:var(--muted);margin-top:4px">Choose your preferred language</small></span><select style="border:1px solid var(--line);padding:8px;border-radius:7px"><option>English</option><option>हिन्दी</option></select></div><div class="settings-row"><span><b>Default travel class</b><small style="display:block;color:var(--muted);margin-top:4px">Preselect this class in train search</small></span><select style="border:1px solid var(--line);padding:8px;border-radius:7px"><option>All Classes</option><option>Sleeper</option><option>AC 3 Tier</option><option>AC 2 Tier</option></select></div><div class="settings-row"><span><b>Account</b><small style="display:block;color:var(--muted);margin-top:4px">Traveller profile</small></span><button class="section-btn" onclick="navTo('Profile')">Manage</button></div></div>`;
+else html=head('How can we help?','Find answers or contact our travel support team.')+`<div class="help-grid"><article class="section-card"><h3>Booking help</h3><p>Learn how to book, change or cancel a train ticket.</p><button class="section-btn" onclick="this.parentElement.querySelector('p').textContent='In Explore, choose a train, select a seat, enter passenger details and choose a demo payment method.';this.hidden=true">View booking guide →</button></article><article class="section-card"><h3>Payments & refunds</h3><p>Get help with payment status, refunds and failed transactions.</p><button class="section-btn" onclick="this.parentElement.querySelector('p').textContent='Checkout simulates a payment. No money is collected.';this.hidden=true">View payment guide →</button></article><article class="section-card"><h3>PNR & journey status</h3><p>Check your current reservation status or train running updates.</p><button class="section-btn" onclick="navTo('PNR status')">Check a PNR →</button></article><article class="section-card"><h3>Talk to our team</h3><p>Travel support is available around the clock.</p><button class="section-btn" onclick="toast('Travel support is available 24 × 7')">Contact support →</button></article></div>`;pageRoot.innerHTML=`<section class="section-panel">${html}</section>`;pageRoot.querySelectorAll('.switch').forEach(b=>b.onclick=()=>b.classList.toggle('on'))}
+function checkPnr() {
+  const pnr = document.getElementById('pnrInput').value.trim();
+  const result = document.getElementById('pnrResult');
+  if ((issuedTickets.has(pnr) && !issuedTickets.get(pnr).mode) || pnr === confirmedExample.pnr) {
+    navTo('Ticket ' + pnr);
+    return;
+  }
+  if (!/^\d{10}$/.test(pnr)) result.textContent = 'Enter a valid 10-digit PNR number.';
+  else if (pnr === '8173054629') result.textContent = 'RAC 12 · Gatimaan Express';
+  else result.textContent = 'No booking matches this PNR.';
+}function trackAnother() {
+  const number = document.getElementById('trackInput').value.trim();
+  if (trackingRecords[number]) {
+    navTo('Tracking ' + number);
+    return;
+  }
+  document.getElementById('trackingMessage').textContent = /^\d{5}$/.test(number)
+    ? 'No demo tracking record for this train number.'
+    : 'Enter a five-digit train number.';
+}function openSavedRoute(f,t){navTo('Explore');document.getElementById('from').value=f;document.getElementById('to').value=t;document.getElementById('search').click()}
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('.overlay').classList.remove('show'));document.querySelectorAll('.overlay').forEach(o=>o.onclick=e=>{if(e.target===o)o.classList.remove('show')});document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>navTo(b.dataset.tab,b));document.querySelectorAll('[data-tab]').forEach(b=>{if(!b.classList.contains('nav'))b.onclick=()=>navTo(b.dataset.tab)});document.querySelectorAll('.switch').forEach(b=>b.onclick=()=>b.classList.toggle('on'));const menuButton=document.getElementById('menuBtn'),sidebar=document.getElementById('sidebar'),shell=document.querySelector('.shell');menuButton.onclick=()=>{if(innerWidth>850){shell.classList.remove('sidebar-hidden')}else sidebar.classList.toggle('open')};sidebar.addEventListener('contextmenu',e=>{e.preventDefault();if(innerWidth>850)shell.classList.add('sidebar-hidden');else sidebar.classList.remove('open')});document.addEventListener('click',e=>{if(innerWidth<=850&&sidebar.classList.contains('open')&&!sidebar.contains(e.target)&&!menuButton.contains(e.target))sidebar.classList.remove('open')});function toast(s){let t=document.getElementById('toast');t.textContent=s;t.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.classList.remove('show'),2600)}
+function syncMenuState() {
+  const expanded = sidebar.classList.contains('open');
+  menuButton.setAttribute('aria-expanded',String(expanded));
+  menuButton.setAttribute('aria-label',expanded ? 'Close navigation' : 'Open navigation');
+}
+new MutationObserver(syncMenuState).observe(sidebar,{attributes:true,attributeFilter:['class']});
+new MutationObserver(syncMenuState).observe(shell,{attributes:true,attributeFilter:['class']});
+window.addEventListener('resize',syncMenuState);
+syncMenuState();
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape' && sidebar.classList.contains('open')){
+    sidebar.classList.remove('open');
+    menuButton.focus();
+  }
+});
+window.addEventListener('hashchange', () => {
+  const active = pageRoot.dataset.view;
+  if(relatedBooking && location.hash==='#related-booking/'+relatedBooking.key+'/'+active.split(' ')[0]) return;
+  if (location.hash.slice(1) !== pageRoutes.get(active)) showCurrentPage();
+});
+const drawer = document.getElementById('journeyDrawer');
+menuButton.onclick = () => {
+  sidebar.classList.add('open');
+  drawer.showModal();
+};
+function closeDrawer() {
+  sidebar.classList.remove('open');
+  if (drawer.open) drawer.close();
+}
+drawer.querySelector('.drawer-dismiss').onclick = closeDrawer;
+drawer.addEventListener('click', event => {
+  if (event.target.closest('a,button') || event.clientX >= drawer.getBoundingClientRect().right) closeDrawer();
+});
+drawer.addEventListener('close', () => sidebar.classList.remove('open'));
+drawer.addEventListener('contextmenu', event => { event.preventDefault();closeDrawer(); });
+window.addEventListener('hashchange',closeDrawer);
+const homePath = location.protocol==='file:' ? './index.html' : '/';
+document.querySelector('.journey-brand').href = homePath;
+sidebar.querySelector('.brand').href = homePath;showCurrentPage();
+</script><script src="./common-menu.js"></script></body></html>
